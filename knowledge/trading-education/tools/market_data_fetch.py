@@ -28,6 +28,7 @@ def validate(raw):
         if k not in cols:
             raise ValueError("missing "+k)
     dates=set()
+    previous_date = None
     for row in rows:
         d=row[cols["date"]]
         o,h,l,c,v=[float(row[cols[k]]) for k in ("open","high","low","close","volume")]
@@ -36,6 +37,9 @@ def validate(raw):
         date.fromisoformat(d)
         if d in dates or not re.fullmatch(r"\d{4}-\d{2}-\d{2}",d) or not (0<l<=min(o,c)<=max(o,c)<=h and v>=0):
             raise ValueError("invalid or duplicate row "+d)
+        if previous_date is not None and d <= previous_date:
+            raise ValueError("nonchronological OHLCV " + d)
+        previous_date = d
         dates.add(d)
     return len(rows)
 
