@@ -11,7 +11,22 @@ import urllib.request
 import urllib.error
 import time
 import os
+import tempfile
 from pathlib import Path
+
+def atomic_write(path, raw):
+    """Replace a complete file on the same filesystem; preserve old data on failure."""
+    temporary = None
+    try:
+        with tempfile.NamedTemporaryFile(dir=path.parent, prefix="."+path.name+".", delete=False) as stream:
+            temporary = Path(stream.name)
+            stream.write(raw)
+            stream.flush()
+            os.fsync(stream.fileno())
+        temporary.replace(path)
+    finally:
+        if temporary is not None:
+            temporary.unlink(missing_ok=True)
 
 def get(url):
     with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent":"TMM-research"}), timeout=30) as response:
@@ -143,7 +158,7 @@ def fetch(symbol, output):
             if count != item["rows"] or digest != item.get("sha256"):
                 raise ValueError("Snapshot export integrity mismatch")
             output.mkdir(parents=True, exist_ok=True)
-            (output / (symbol+".csv")).write_bytes(raw)
+            atomic_write(output / (symbol+".csv"), raw)
             return {"symbol":symbol,"rows":count,"sha256":digest,"adjustment":"unverified","source":manifest["url"],"snapshot_sha256":manifest["sha256"]}
         raise ValueError("Symbol unavailable in local snapshot; no HTTP retry")
     source = "Pubmarks/datasets"
@@ -166,7 +181,7 @@ def fetch(symbol, output):
             raw = fetch_stooq(symbol)
         count = validate(raw)
     output.mkdir(parents=True,exist_ok=True)
-    (output/f"{symbol}.csv").write_bytes(raw)
+    atomic_write(output/f"{symbol}.csv", raw)
     return {"symbol":symbol,"rows":count,"sha256":hashlib.sha256(raw).hexdigest(),"adjustment":"unverified","source":source,"missing_archive_years_since_2010":missing_years}
 
 def cache_policy_matches(item):
@@ -217,9 +232,7 @@ def run_batch(symbols, output):
             if result is None:
                 result = fetch(symbol, output)
             cached[symbol] = result
-            tmp_index = output / "success-index.tmp"
-            tmp_index.write_text(json.dumps({"results": list(cached.values())}, indent=2)+"\n", encoding="utf-8")
-            tmp_index.replace(index)
+            atomic_write(index, (json.dumps({"results": list(cached.values())}, indent=2)+"\n").encode("utf-8"))
             results.append(result)
             print(json.dumps(result), flush=True)
         except Exception as e:
@@ -231,9 +244,7 @@ def run_batch(symbols, output):
                "successful": len(results), "failed": len(failures),
                "status": "complete" if not failures else ("partial" if results else "failed"),
                "results": results, "retry_queue": failures}
-    tmp = output / "batch-summary.tmp"
-    tmp.write_text(json.dumps(summary, indent=2)+"\n", encoding="utf-8")
-    tmp.replace(output / "batch-summary.json")
+    atomic_write(output / "batch-summary.json", (json.dumps(summary, indent=2)+"\n").encode("utf-8"))
     return summary
 
 if __name__=="__main__":
