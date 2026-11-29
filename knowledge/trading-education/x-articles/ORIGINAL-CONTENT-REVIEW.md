@@ -9,7 +9,7 @@
 3. 解释误读。结合市场结构、真实价格行为、成交量与市场环境、投资者行为、认知偏误、风险和决策，说明交易者为什么容易把观察读成确定性。
 4. 写出独立观点。用一到两句交代本项目新增了哪项观察、证据或分析方法，以及证据支持到哪里。教材改写、英译、换词和排版属于整理。教材、权威结论和流行意见都需要交叉核验，分歧也需要证据。
 5. 保留相反解释。注明哪些条件下观点成立、什么时候会失效、什么观察会改变判断。没有检验的内容写成假设。禁止用单一标的的选例推断普遍规律。
-6. 推进大样本。长期目标为 20,000 个独立有效信号，分别检查 20、60、120、250 个交易日。预定义信号、匹配对照、去除重复重叠事件、处理前视和幸存者偏差，并记录样本缺口与成本。研究未完成前，禁止虚构胜率、收益率或统计结论。
+6. 推进大样本。长期目标为 三源交叉核验的实际有效信号，分别检查 20、60、120、250 个交易日。预定义信号、匹配对照、去除重复重叠事件、处理前视和幸存者偏差，并记录样本缺口与成本。研究未完成前，禁止虚构胜率、收益率或统计结论。
 
 ## 证据标注
 
@@ -74,3 +74,7 @@ Mandatory for all 60 lessons, Articles, standalone posts, Threads, market commen
 These are project interpretations to investigate and express in natural American English with Chinese review text. Include genuine supporting and opposing cases where evidence permits. No fabricated statistics, personal trades, or claims of completed large-sample research. Keep the existing 20,000 distinct eligible signal target and 20/60/120/250-session horizons. Lesson 08 final bilingual files, charts and ZIP require separate actual revision and verification; this rule update does not certify them.
 
 Brand principle: Don't just learn how to read the market. Learn how to think about it. Evidence first.
+
+
+## 2026-11-30 — Mandatory for every subsequent lesson
+No fixed minimum signal count (including 20,000 or 2,000). Stock Analysis is the primary source, Yahoo Finance the cross-check, and Investing.com the third reconciliation source. Report actual sample counts and limitations; retain 20/60/120/250 trading-session horizons. This rule supersedes any earlier conflicting quota. Do not delay lesson production to reach a numerical quota. Follow CONTINUITY-RULES.md.
