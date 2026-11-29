@@ -13,3 +13,16 @@ Define candidate levels from completed five-bar swings, available only at confir
 Support and resistance definitions; swing-derived candidate levels; zones; retests; repeated touches; failures; role reversal; closing vs intraday breaks; volume; multi-timeframe context; anchoring; examples and counterexamples; checklist and exercise. Full Article first, then V2.0 short posts.
 ## Inherited case
 NVDA Nov 12 low 148.80, Nov 20 low 124.50, Nov 27 close 150.49; arithmetic decline 16.33%, recovery 20.88%. Course data inherited from owner-provided screenshots/prior lesson, not newly independently checked. No new chart, market download or completed backtest in this checkpoint. Do not call Nov 20 retest verified without evidence. Preserve historical lessons.
+
+
+## 2026-11-29 — first screenshot and literature review
+Owner supplied five TradingView daily screenshots, visually accepted for study, indicative feed. Latest close visible: NVDA 150.49, AAPL 358.54, KO 97.40, SPY 728.32, QQQ 650.99. Screenshot IDs respectively file_000000007b908211b3f5c340c3e344d2, file_0000000069808211b000119ea4ca5755, file_000000009a348211a0361d4f9728b238, file_00000000e5088207af013011f1f60970, file_00000000bae4820787ab38ec3dda3f02. No screenshot bytes committed. Historical exact NVDA lows inherited from earlier owner data; not visible as exact values in latest screenshot. Calculations: (124.50/148.80-1)*100 = -16.33%; (150.49/124.50-1)*100 = 20.88%. Visual candidate areas only: AAPL 330–340, KO 86–90, SPY 725–735, QQQ 740–750. Not preregistered historical tests or proven role reversals.
+### Actual web literature retrieval
+- Scientific Reports (2014), Memory effects in stock price dynamics: evidences of technical trading, discussion and supports/resistances sections, https://www.nature.com/articles/srep04487 ; London stock sample, conditional bounce frequency increased with previous bounces versus shuffled/random comparisons.
+- Chung and Bellotti (2021), abstract, https://arxiv.org/abs/2101.07410 ; intraday prior bounce count association and temporal decay. Do not generalize to daily US equity returns.
+- Osler (2000), results/Table 8, https://support-and-resistance.technicalanalysis.org.uk/Osler2000.pdf ; published FX levels 60.8% bounce vs artificial levels 56.2%, difference 4.6 percentage points, not profitability.
+- Automatic identification and evaluation of Fibonacci retracements, abstract, https://doi.org/10.1016/j.eswa.2021.115893 ; wider zones associated with more detected bounces, not necessarily profitable. Freeze zone widths before outcome; compare matched random zones of same width.
+### Original teaching insight
+A bounce is not proof that your line mattered. A wider zone can make a chart look more convincing without making a forecast more useful. Test against an equally wide control and keep failed levels visible.
+### Next test design
+Compare touch count conditional on age, trend and volatility; separate bounce count from mere touch count and distinguish repeated sessions in one encounter from independent encounters. Classify support break, reclaim, underside retest and rejection separately; absent retest is unresolved, not successful role reversal. Use predeclared horizons and boundaries; no completed backtest, independent data download or annotated charts in this checkpoint.
