@@ -276,3 +276,7 @@ Supersede the earlier 200-event minimum with at least 20,000 distinct eligible h
 从第 8 课生产版起，全部课程与公开内容采用 [原创内容与独立观点审核](x-articles/ORIGINAL-CONTENT-REVIEW.md)。每个核心命题记录教材与权威研究、市场支持与反例、成立和失效条件、周期、误读原因及项目推论。每篇文章和独立帖逐篇评分，90/100 是项目内部发布门槛。数据错误、虚构证据、抄袭、误导性结论或图文不符直接退回修复复验。保留 20,000 个独立有效信号与 20、60、120、250 交易日的研究目标。
 
 Work 负责证据研究、制作、验收、仓库同步和 ZIP。用户在当前聊天完成最终编辑审核和发布。X 发布与定时操作由用户执行。
+
+
+## 2026-11-30 — Owner supersedes fixed signal-count target
+The previous 20,000 (and earlier 200/2,000) signal-count targets are no longer mandatory. Use three fixed historical-data sources: Stock Analysis (primary), Yahoo Finance (cross-check), Investing.com (third-source reconciliation). These are three websites, not necessarily three independent upstream vendors. Cache retrieved data, align dates, adjustment and session coverage, record differences and missing coverage. Do not block course production on minor explained discrepancies or unavailable bulk data. Retain 20/60/120/250-session horizons, fixed definitions, matched controls and honest actual sample counts; no predictive claims without sufficient evidence. This amendment supersedes conflicting numeric quotas in earlier rules and review documents without rewriting historical or LOCKED material.
