@@ -58,3 +58,19 @@
 - 数据与图文硬伤检查、修复结果、复验依据及最终审核人。
 
 原创性优先于发布数量，证据优先于观点，教育价值优先于短期流量。Evidence first.
+
+## 2026-11-30 — Owner-approved editorial stance: our opinions, judgments and perspectives
+
+Mandatory for all 60 lessons, Articles, standalone posts, Threads, market commentary and substantive replies. Originality requires an explicit independent editorial position, not merely reorganizing textbooks, citing papers or displaying charts. Integrate our reasoning into each substantive section, not only the conclusion. Explain what we agree or disagree with, why, what conventional explanations omit, what actual market evidence supports or contradicts our view, and what would change our judgment. Do not manufacture disagreement or present an untested opinion as an empirical finding. Keep facts, attributed research, original interpretation and hypotheses distinct. Use the Market + Mind + Evidence + Decision framework: observable market behavior, possible psychological mechanisms, evidence and limitations, and a practical decision or invalidation rule. Do not infer investor intentions directly from aggregate data. Evidence may overturn our position. Review the actual draft against this standard before delivery; repair deficiencies and recheck without waiting for routine approval. Preserve published and LOCKED material.
+
+### Lesson 08 — owner-approved original editorial positions (not validated population-level findings)
+1. Volume measures trading activity, not conviction or consensus. High volume alone cannot distinguish chasing, panic, stop-driven activity or disagreement.
+2. Unusual volume merits attention, not automatic trust. Examine whether price retains its gains or losses using a predefined follow-through rule; volume alone does not confirm continuation.
+3. The comparison baseline matters: ask relative to what, using comparable completed periods or matched intraday observation times. A 20-session RVOL threshold is a teaching convention, not a validated universal signal.
+4. Weekly total volume can conceal changes in activity intensity. Compare total, per-session and, where session coverage is verified, per-hour volume. Label estimates and early-close/extended-hours limitations.
+5. Incomplete bars are useful observations, not final outcomes. State the as-of time and compare like with like; do not use future completed bars as information available earlier.
+6. A volume spike may create urgency and confirmation bias; urgency is not evidence of follow-through. Separate psychological hypotheses from measured behavior. Predefine outcome rules, retain counterexamples and distinguish retrospective teaching examples from predictive tests.
+
+These are project interpretations to investigate and express in natural American English with Chinese review text. Include genuine supporting and opposing cases where evidence permits. No fabricated statistics, personal trades, or claims of completed large-sample research. Keep the existing 20,000 distinct eligible signal target and 20/60/120/250-session horizons. Lesson 08 final bilingual files, charts and ZIP require separate actual revision and verification; this rule update does not certify them.
+
+Brand principle: Don't just learn how to read the market. Learn how to think about it. Evidence first.
