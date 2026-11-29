@@ -17,6 +17,15 @@ jobs:
       - uses: actions/checkout@v5
         with:
           persist-credentials: true
+      - name: Register run before network calls
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          printf '{"run_id":"%s","commit":"%s","status":"started"}\n' "$GITHUB_RUN_ID" "$GITHUB_SHA" > knowledge/trading-education/integration/market-api-latest-run.json
+          git add knowledge/trading-education/integration/market-api-latest-run.json
+          git commit -m "Register market API run"
+          git pull --rebase origin memory/the-market-mind-daily
+          git push origin HEAD:memory/the-market-mind-daily
       - name: Collect bounded market data
         env:
           TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
