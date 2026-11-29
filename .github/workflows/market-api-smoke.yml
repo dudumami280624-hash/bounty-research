@@ -1,0 +1,22 @@
+name: Market API smoke test
+on:
+  workflow_dispatch:
+  push:
+    branches: [memory/the-market-mind-daily]
+    paths: ['.github/workflows/market-api-smoke.yml']
+permissions:
+  contents: read
+concurrency:
+  group: market-api-shared
+  cancel-in-progress: false
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check API connectivity (one request per provider)
+        env:
+          TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+        run: python3 knowledge/trading-education/integration/api-smoke-test.py
