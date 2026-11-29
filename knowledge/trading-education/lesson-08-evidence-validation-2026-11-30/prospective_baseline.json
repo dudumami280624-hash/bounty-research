@@ -1,0 +1,32 @@
+{
+  "first_event_date_et": "2026-12-01",
+  "latest_input_date_et": "2026-11-27",
+  "captured_prospective_sessions": 0,
+  "events": [],
+  "mature_outcomes": {
+    "20": {
+      "mature": 0,
+      "positive": 0,
+      "kept_mature": 0,
+      "kept_positive": 0
+    },
+    "60": {
+      "mature": 0,
+      "positive": 0,
+      "kept_mature": 0,
+      "kept_positive": 0
+    },
+    "120": {
+      "mature": 0,
+      "positive": 0,
+      "kept_mature": 0,
+      "kept_positive": 0
+    },
+    "250": {
+      "mature": 0,
+      "positive": 0,
+      "kept_mature": 0,
+      "kept_positive": 0
+    }
+  }
+}
