@@ -1,4 +1,4 @@
-import os, json, urllib.request, urllib.parse
+import os, json, urllib.request, urllib.parse, urllib.error
 def check(name, base, path, params, secret, key, validate):
     token=os.environ.get(secret)
     if not token:
@@ -10,6 +10,9 @@ def check(name, base, path, params, secret, key, validate):
         ok=validate(data)
         print(name+": "+("PASS" if ok else "FAIL: unexpected response"))
         return ok
+    except urllib.error.HTTPError as exc:
+        print(name+': HTTP status '+str(exc.code))
+        return False
     except Exception as exc:
         print(name+": FAIL "+type(exc).__name__)
         return False
