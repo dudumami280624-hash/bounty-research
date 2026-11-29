@@ -270,3 +270,9 @@ Supersede the earlier 200-event minimum with at least 20,000 distinct eligible h
 - Editorial mix over ten posts: 60% teaching plus questions, 20% relevant quotes with original analysis, 20% short personal observations/discussion. First two weeks use this baseline. Aim for 1–3 original posts/day, quality over quota; space similar posts at least 45–60 minutes; prioritize genuine replies in first 1–2 hours and substantive engagement with 3–5 relevant posts daily. These are owner-operated publishing recommendations, not authorization for automated external actions.
 - Record available real impressions, substantive replies and reply rate, quotes/reposts, bookmarks and bookmark rate, follower change, discussion depth, hook type, content type and timing. First seven days observe without premature changes; day 7 preliminary review, day 14 full comparison and adjust based on evidence. Track dwell time only if actually available. Algorithm weights, score thresholds, spacing effects and author diversity are hypotheses, not verified platform rules or promises of reach.
 - Pre-release review: truthful hook, original insight, accurate data/chart, limitations, real evidence, beginner clarity, relevant psychology, answerable question, natural English, genuine learning value. Do not publish or claim completion until actual deliverables and evidence have been checked.
+
+## 原创内容与独立观点｜长期执行
+
+从第 8 课生产版起，全部课程与公开内容采用 [原创内容与独立观点审核](x-articles/ORIGINAL-CONTENT-REVIEW.md)。每个核心命题记录教材与权威研究、市场支持与反例、成立和失效条件、周期、误读原因及项目推论。每篇文章和独立帖逐篇评分，90/100 是项目内部发布门槛。数据错误、虚构证据、抄袭、误导性结论或图文不符直接退回修复复验。保留 20,000 个独立有效信号与 20、60、120、250 交易日的研究目标。
+
+Work 负责证据研究、制作、验收、仓库同步和 ZIP。用户在当前聊天完成最终编辑审核和发布。X 发布与定时操作由用户执行。
