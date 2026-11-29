@@ -3,7 +3,7 @@
   "run_attempt": 1,
   "workflow_commit_sha": "a8d20baaad66fb6a1896e2d46e08a08f9c4e1720",
   "run_url": "https://github.com/dudumami280624-hash/bounty-research/actions/runs/46309494343",
-  "recorded_at_utc": "2026-11-29T20:58:41.672265+00:00",
-  "verification_status": "early_locator_only_not_job_result",
-  "note": "Recorded before extraction; not evidence of successful OCR or passing CI."
+  "recorded_at_utc": "2026-11-29T21:00:42.483873+00:00",
+  "verification_status": "run_locator_only_not_job_result",
+  "note": "This file proves the workflow reached this step; inspect job logs and final conclusion separately."
 }
