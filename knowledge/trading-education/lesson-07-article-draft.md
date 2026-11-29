@@ -1,11 +1,11 @@
 # Lesson 07 | Support and Resistance
-Status: bilingual Article draft; not approved for publication. Owner-provided indicative TradingView screenshots and inherited Lesson 06 data; exact historical OHLC and independent backtest pending. Figure slots are plans, not completed images.
+Status: revised bilingual editorial draft; final image-text consistency review pending. Owner-provided indicative TradingView screenshots; no completed empirical backtest.
 
 ## English
 ### A confirmed low can still fail
 $NVDA bounced nearly 21% from $124.50. Does that make it reliable support?
 
-On November 12, 2026, Nvidia reached $148.80. Two sessions later that low met our five-bar rule. Price subsequently traded at $124.50 on November 20, another 16.33% lower. The swing was valid. The level failed anyway. By November 27 the stock closed at $150.49, 20.88% above the later low. That recovery does not establish how the next encounter with $124.50 will end. [Figure 1: NVDA daily, inherited exact lows; verify labels against source.]
+On November 12, 2026, Nvidia reached $148.80. Two sessions later that low met our five-bar rule. On November 19, the stock closed at $145.98, below that earlier low. Price subsequently traded at $124.50 on November 20, another 16.33% lower. The swing was valid. The level failed anyway. By November 27 the stock closed at $150.49, 20.88% above the later low. That recovery does not establish how the next encounter with $124.50 will end. [Figure 01: NVDA daily.]
 
 ### 1. What support and resistance mean
 Support is a price area where declines have previously slowed or reversed, or where a trader expects such a response. Resistance is the corresponding area for advances. Separate observed behavior from expectation. A swing low or high supplies a candidate reference; our five-bar rule identifies a local extreme only after two subsequent completed bars. It is not a universal requirement for identifying support or resistance.
@@ -14,7 +14,7 @@ Support is a price area where declines have previously slowed or reversed, or wh
 A precise price is useful as a reference. A zone allows for nearby reactions without pretending every participant acts at the same price. KO's daily chart suggests repeated reactions around $74–76 in March–April and a later trading area around $86–90. These are retrospective visual estimates, not optimized or tested boundaries. Set the boundaries before a future test. Widening them after a failure changes the question. [Figure 2: KO daily.]
 
 ### 3. A retest is new evidence
-A return to a candidate area after price has moved away is a new encounter. A hold, a break or an unresolved reaction are different outcomes. AAPL's rising daily structure offers a candidate pullback example near $330; the exact encounter dates and levels require checking before labeling a successful retest. Several bars inside one zone need not be several independent tests. [Figure 3: AAPL daily.]
+A return to a candidate area after price has moved away is a new encounter. A hold, a break or an unresolved reaction are different outcomes. AAPL illustrates why a reference line is not a floor. The recorded historical cross-check gives October 1 and November 3 lows of $325.81 and $325.33, respectively, below the $330 reference. These excursions must not be counted as clean holds. Several bars inside one zone need not be several independent tests. [Figure 3: AAPL daily.]
 
 ### 4. Does repetition make a level stronger?
 Past reactions can make a level worth watching. They do not guarantee another reaction. Research on intraday series has found associations between previous bounces and later bounce frequency, and evidence of decay over time. These findings are not universal daily-equity rules. Record age, number of distinct encounters, reaction size, trend and volatility. Do not count touches as successful bounces.
@@ -29,11 +29,15 @@ SPY closed at $728.32 on November 27, inside a retrospectively estimated $725–
 A move above resistance during a session differs from a close above it. A close above it differs from sustained continuation. QQQ's October move above an earlier high region and subsequent retreat is a candidate failed-break example, not a formally dated event until the boundaries and OHLC are checked. [Figure 5: QQQ daily.]
 Illustration only: resistance $98–100, high $102 and close $99 means an intraday excursion without a closing breakout. A later close $102 is a closing breakout; a subsequent close $97 is full-zone failure under this example's rule. A close $99 is re-entry, not full-zone failure.
 
+[Figures 08–10: hypothetical support failure, role reversal and breakout examples.]
+
 ### 8. Volume adds context
 Volume counts activity, not a guarantee of direction. Compare a completed day's volume with the preceding 20 completed days; exclude the current day from the baseline. High volume can accompany advances, declines and failed breaks. The proposed relative-volume thresholds are research parameters, not trading rules. Daily OHLCV does not reveal the motives of individual participants.
 
+[Figure 11: relative volume illustration.]
+
 ### 9. Timeframes must agree with the question
-A daily bounce can occur inside a weekly decline. A weekly decline can occur within a longer advance. Use monthly context, weekly structure and daily encounters, with completed bars and consistent price adjustment. Do not call NVDA's local recovery a long-term reversal solely from its daily chart. [Figure 6: reuse weekly/monthly source only after reopening and checking.]
+A daily bounce can occur inside a weekly decline. A weekly decline can occur within a longer advance. Use monthly context, weekly structure and daily encounters, with completed bars and consistent price adjustment. Do not call NVDA's local recovery a long-term reversal solely from its daily chart. [Figures 06–07: NVDA weekly and monthly; November monthly bar unfinished.]
 
 ### 10. Your cost is not the market's obligation
 KO's peak near $100 and subsequent close $97.40 makes round-number behavior worth investigating, not proof of its cause. FX order research offers a possible mechanism, but it cannot establish KO order flow. If you bought at $100 and price is $80, your loss is 20% and break-even requires a 25% rise. Your entry price explains your P&L, not where the market must turn.
@@ -41,8 +45,12 @@ KO's peak near $100 and subsequent close $97.40 makes round-number behavior wort
 ### 11. A checklist before drawing a conclusion
 Which timeframe? What observable event defines the level? When was it known? Are the boundaries fixed? Has price returned after departing? What counts as a hold, failure or unresolved result? Does volume add information? What evidence would invalidate the interpretation?
 
+[Figure 12: checklist.]
+
 ### 12. Practice
 Hypothetical resistance $98–100. Session A high $102 close $99. Session B high $103 close $102. Session C close $97. Identify the intraday excursion, closing breakout and subsequent full-zone failure. Answer: A, B, C respectively under the stated rule. None alone estimates future profitability.
+
+[Figure 13: practice.]
 
 Would you still draw the same support line if you had never owned the stock?
 
@@ -51,13 +59,13 @@ Educational only. Not financial advice.
 
 ## 中文审阅稿
 ### 已确认的低点仍然可能失守
-英伟达从124.50美元反弹近21%，这意味着可靠支撑已经形成了吗？2026年11月12日低点148.80美元在两个交易日后满足五根K线规则，11月20日价格却跌至124.50美元，较前低再跌16.33%。波段识别有效，价位仍然失守。11月27日收盘150.49美元，较后一个低点反弹20.88%。这不能证明下一次回到124.50美元时一定守住。
+英伟达从124.50美元反弹近21%，这意味着可靠支撑已经形成了吗？2026年11月12日低点148.80美元在两个交易日后满足五根K线规则，11月19日收盘145.98美元，已低于前低；11月20日价格又跌至124.50美元，较前低再跌16.33%。波段识别有效，价位仍然失守。11月27日收盘150.49美元，较后一个低点反弹20.88%。这不能证明下一次回到124.50美元时一定守住。
 ### 1. 支撑与阻力
 支撑是过去下跌曾减缓或反转、或者预期可能出现这种反应的价格区域；阻力对应上涨。区分观察与预期。五根K线规则在右侧两根完成后确认局部极值，只提供候选参考，不是支撑阻力的通用必要条件。
 ### 2. 线还是区域
 精确价位提供参考，区域允许邻近价格反应。KO三四月约74—76美元、后来约86—90美元的区域是事后视觉估计，不是优化后的边界。未来测试前固定区域，失败后扩大区域等于改变问题。
 ### 3. 回测提供新证据
-价格离开后重新进入候选区域是新的测试。守住、失守和未决是不同结果。AAPL上涨结构中约330美元附近是候选案例，具体日期及价位仍需核对。同一区域连续数根K线不等于多次独立测试。
+价格离开后重新进入候选区域是新的测试。守住、失守和未决是不同结果。AAPL说明参考线不是价格底线。历史核对记录显示10月1日和11月3日最低价分别为325.81和325.33美元，均低于330美元参考线，不能计为毫无跌破的守住案例。同一区域连续数根K线不等于多次独立测试。
 ### 4. 多次测试
 历史反弹值得关注但不保证再次反弹。部分日内研究发现反弹次数与后续反弹频率有关，也发现时间衰减。不能直接推广到美股日线。记录时间间隔、独立测试次数、反弹幅度、趋势及波动率。
 ### 5. 支撑失效
@@ -80,4 +88,4 @@ KO接近100美元后回落至97.40美元，是整数关口候选案例而非因�
 The Market Mind | 证据优先。仅用于教育分享，不构成投资建议。
 
 ## Internal evidence and release gates
-Research sources and limitations in lesson-07-research-kickoff.md. No new independent source retrieval in this drafting checkpoint. Verify bibliography before release, including Osler 2000/2001 and Chung & Bellotti 2021. Figure 1–6 are planned; no image bytes or annotations created. Reopen exact screenshots, check dates, OHLC, adjustment basis and visual coordinates; remove unverified candidate claims or label them explicitly. No completed empirical backtest; preserve 20,000 distinct eligible signals target. No external publication.
+Revised editorial text; figure mapping 01–13 and cover. Historical cross-check values inherited from free-source-access-checkpoint-2026-11-29.md and prior course review; NVDA November 19 close requires source provenance confirmation before release. No new independent retrieval in this edit. Exact image bytes and bibliography not inspected in this checkpoint. No empirical backtest or external publication. Preserve 20,000 distinct eligible signals target.
