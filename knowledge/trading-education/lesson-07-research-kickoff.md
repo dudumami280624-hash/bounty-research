@@ -1,0 +1,15 @@
+# Lesson 07 — Support and Resistance: research kickoff
+Date: 2026-11-29. Status: research draft, not publication-ready.
+## Sources consulted
+- Carol Osler (2000), Support for Resistance: Technical Analysis and Intraday Exchange Rates, New York Fed Economic Policy Review 6(2), pp. 53–68, abstract and conclusion: https://www.newyorkfed.org/research/epr/00v06n2/0007osle.html . Six FX firms, three currency pairs, 1996–98; published levels predicted intraday interruptions relative to arbitrary levels, with heterogeneous results. Published strength ratings were not useful in this sample (Table 12, p. 64). Not evidence of daily equity profitability.
+- Carol Osler (2001), Currency Orders and Exchange-Rate Dynamics, Staff Report 125, abstract: https://www.newyorkfed.org/research/staff_reports/sr125 . Order clustering at round numbers at a large FX bank provides a possible microstructure explanation. Do not infer actual buyer intent from equity OHLC alone.
+- Fidelity Trading Strategy Desk, Support and resistance: https://www.fidelity.com/learning-center/trading-investing/technical-analysis/support-and-resistance . Conventional supply/demand and role reversal explanations; role reversal is a hypothesis to test, not a guaranteed outcome.
+## Original knowledge card
+A price level can be useful without telling you how strong the next reaction will be. Separate the formation of a swing, its confirmation, a later encounter with its price area, and the outcome of that encounter. A retest adds observations; it does not insure the level against failure.
+Discussion: Would you trust a level after one successful retest? What evidence would change your mind?
+## Proposed validation plan (not executed)
+Define candidate levels from completed five-bar swings, available only at confirmation close. Compare exact levels and preregistered volatility-scaled zones separately. Define first subsequent retest after departure, bounce, closing failure, unresolved and gap-through; freeze boundaries before observing outcomes. Compare matched arbitrary levels conditional on trend, volatility, distance and instrument; prevent look-ahead and overlapping event duplication. Examine 20/60/120/250-session outcomes separately. Maintain project target of 20,000 distinct eligible signals, no quota relaxation. Repeated touches versus exhaustion and role reversal remain open hypotheses.
+## Course sequence
+Support and resistance definitions; swing-derived candidate levels; zones; retests; repeated touches; failures; role reversal; closing vs intraday breaks; volume; multi-timeframe context; anchoring; examples and counterexamples; checklist and exercise. Full Article first, then V2.0 short posts.
+## Inherited case
+NVDA Nov 12 low 148.80, Nov 20 low 124.50, Nov 27 close 150.49; arithmetic decline 16.33%, recovery 20.88%. Course data inherited from owner-provided screenshots/prior lesson, not newly independently checked. No new chart, market download or completed backtest in this checkpoint. Do not call Nov 20 retest verified without evidence. Preserve historical lessons.
