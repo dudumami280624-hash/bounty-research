@@ -5,7 +5,7 @@ on:
     branches: [memory/the-market-mind-daily]
     paths: ['.github/workflows/market-api-collect.yml']
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: market-api-shared
   cancel-in-progress: false
@@ -16,7 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
-          persist-credentials: false
+          persist-credentials: true
       - name: Collect bounded market data
         env:
           TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
@@ -28,3 +28,20 @@ jobs:
           name: market-api-output
           path: market-api-output/
           retention-days: 7
+      - name: Return run status to research branch
+        if: always()
+        env:
+          COLLECTION_STATUS: ${{ job.status }}
+        run: |
+          python3 - <<'PY'
+          import os,json,pathlib
+          p=pathlib.Path("knowledge/trading-education/integration/market-api-latest-run.json")
+          files=sorted(pathlib.Path("market-api-output").glob("*.json"))
+          p.write_text(json.dumps({"run_id":os.environ["GITHUB_RUN_ID"],"attempt":os.environ["GITHUB_RUN_ATTEMPT"],"commit":os.environ["GITHUB_SHA"],"status":os.environ["COLLECTION_STATUS"],"output_names":[x.name for x in files]},indent=2)+"\n")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add knowledge/trading-education/integration/market-api-latest-run.json
+          git commit -m "Record market API run status"
+          git pull --rebase origin memory/the-market-mind-daily
+          git push origin HEAD:memory/the-market-mind-daily
