@@ -9,8 +9,8 @@
 - Windows attempted this run: 20
 - Repeated failures cooling down for automatic retry: 0
 - Page coverage finished but OCR incomplete: 15
-- Actual OCR success pages (new evidence only): 2708
+- Actual OCR success pages (new evidence only): 2711
 - Independent RapidOCR recovered pages: 4
-- Embedded-text pages (new evidence only, not OCR): 7994
+- Embedded-text pages (new evidence only, not OCR): 8186
 - Chart semantics independently verified: 0 (not performed by this scanner)
 - Source page hashes and positions only; no copyrighted pages or OCR excerpts.
