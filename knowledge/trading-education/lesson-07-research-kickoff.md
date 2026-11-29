@@ -38,3 +38,18 @@ Use completed five-bar low/high at confirmation close as anchor. Compare exact r
 ### Original bilingual teaching card
 A support level is not a permanent label. It is an observation that needs updating. A level can hold today and fail tomorrow. The first observation was not necessarily wrong; the mistake is treating it as a promise about the next encounter.
 支撑不是永久有效的标签，而是需要随市场行为更新的观察。今天守住，明天可能失守。之前的观察未必错误，错误在于把它当成下一次必然守住的承诺。
+
+
+## Third checkpoint — role reversal, breakout and relative volume
+SPY owner screenshot: close 728.32 within retrospectively estimated 725–735 former support candidate. Prior break and current approach do not establish resistance; subsequent rejection, reclaim or unresolved are alternatives. QQQ October return below prior high region remains a failed-break candidate, not a preregistered event. NVDA/SPY/QQQ November screenshots show visually elevated volume on some declining sessions; exact historical volume ratios not established.
+### Proposed event definitions
+Freeze zone [L,U] at confirmation. Resistance intraday excursion H>U with C<=U is not a closing breakout; C>U is a closing breakout, not proof of continuation. Subsequent C<L is a full-zone failure; return inside alone is re-entry. Support is symmetric. Track role reversal only after a break, departure and distinct encounter from the opposite side; distinguish rejection, reclaim and unresolved. Record event time and later outcome separately. Use only completed bars. Do not infer intraday order from OHLC.
+### Relative volume pilot
+RVOL = current completed daily volume / mean of preceding 20 completed daily volumes, excluding current bar. Experimental disjoint bins: <=1, >1 and <1.5, >=1.5. Missing/zero denominator or incompatible volume series excluded with reason. Match trend, volatility, liquidity and breakout direction; examine incremental information relative to price-only baseline. No threshold is validated or optimal. Preserve 20/60/120/250-session outcomes and 20,000 distinct eligible signal target.
+### Executed synthetic logic checks (not market backtest)
+Illustrative zone 98–100: H102 C99 => intraday excursion; H103 C102 => closing breakout; subsequent C97 => full-zone failure; C99 => re-entry, not automatically failure. Relative-volume boundary cases 1, 1.25, 1.5 and 2 assigned to disjoint bins. See checkpoint execution results. No new external source retrieval, historical data download, empirical volume test or chart annotation this round.
+### Original bilingual knowledge card
+A breakout tells you where price closed. It does not tell you where price will close next. Volume adds context, not certainty. What matters is whether the evidence still supports your interpretation after the market returns to the level.
+突破告诉你价格收在哪里，却不能告诉你下一次会收在哪里。成交量提供背景，而不是确定性。真正重要的是，当价格重新回到该区域时，证据是否仍然支持你的判断。
+
+Synthetic fixture checks executed in session: 8/8 passed; not production integration or empirical evidence.
