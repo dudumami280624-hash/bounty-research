@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "source": "Owner-provided free-tier limits; live account limits not independently verified",
+  "finnhub": {
+    "secret_env": "FINNHUB_API_KEY",
+    "requests_per_minute": 50,
+    "requests_per_second": 5,
+    "daily_limit": null,
+    "historical_candles": false,
+    "personal_use_only": true
+  },
+  "twelve_data": {
+    "secret_env": "TWELVEDATA_API_KEY",
+    "credits_per_minute": 5,
+    "credits_per_day": 750,
+    "credits_per_symbol_request": 1,
+    "reset_utc": "00:00",
+    "max_candles_per_request": 5000
+  },
+  "policy": {
+    "cache_first": true,
+    "shared_budget_across_jobs": true,
+    "persist_usage_across_runs": true,
+    "on_429": "Honor Retry-After; otherwise exponential backoff; stop when daily budget exhausted",
+    "max_retries": 3,
+    "paid_upgrade": false,
+    "log_secrets": false
+  }
+}
