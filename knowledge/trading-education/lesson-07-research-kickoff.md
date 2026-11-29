@@ -53,3 +53,11 @@ A breakout tells you where price closed. It does not tell you where price will c
 突破告诉你价格收在哪里，却不能告诉你下一次会收在哪里。成交量提供背景，而不是确定性。真正重要的是，当价格重新回到该区域时，证据是否仍然支持你的判断。
 
 Synthetic fixture checks executed in session: 8/8 passed; not production integration or empirical evidence.
+
+
+## Fourth checkpoint — round numbers, personal anchors and timeframe conflicts
+Retrieved New York Fed Staff Report 125 (Osler 2001), https://www.newyorkfed.org/research/staff_reports/sr125 , abstract; published Journal of Finance 58(5), 1791–1819, DOI 10.1111/1540-6261.00588. FX order clustering at round numbers is observed; not direct evidence of KO order flow. Staff Report 150 (Osler 2002), https://www.newyorkfed.org/research/staff_reports/sr150.html , abstract: stop-loss-associated rapid currency moves persisted statistically for hours, not days in most results. Do not generalize to long-term equity support.
+KO screenshot shows a peak around $100 and subsequent retreat to $97.40; round-number resistance is a candidate, not proven causation. A personal purchase price is a reference point, not independent market evidence. Hypothetical purchase $100, current $80: loss 20%, recovery to cost requires 25%; no claim of actual investor trades.
+Multi-timeframe rule: identify monthly primary context, weekly structure, daily encounter, all using completed bars and common adjustment basis. Daily bounce does not establish weekly reversal. NVDA current daily screenshot and inherited lows show local rebound; weekly/monthly screenshots from Lesson 06 may be reused if accessible, but this checkpoint has not reopened them. No new multi-timeframe verification claimed.
+Original teaching card: Your entry price explains your P&L. It does not explain where the market has to turn. Would you still draw the same support line if you had never owned the stock?
+Pilot: compare round-number zones with equally wide non-round matched zones; normalize quoted price and tick size, avoid split-adjusted historic price artifacts; match volatility, trend, distance and age. No empirical run yet.
