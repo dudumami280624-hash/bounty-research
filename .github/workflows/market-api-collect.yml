@@ -1,0 +1,30 @@
+name: Market API collection
+on:
+  workflow_dispatch:
+  push:
+    branches: [memory/the-market-mind-daily]
+    paths: ['.github/workflows/market-api-collect.yml']
+permissions:
+  contents: read
+concurrency:
+  group: market-api-shared
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Collect bounded market data
+        env:
+          TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+        run: python3 knowledge/trading-education/integration/market-api-collect.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: market-api-output
+          path: market-api-output/
+          retention-days: 7
