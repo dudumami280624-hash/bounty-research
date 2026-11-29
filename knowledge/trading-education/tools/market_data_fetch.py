@@ -179,8 +179,8 @@ def cache_policy_matches(item):
                 and any(x.get("symbol") == item.get("symbol") and x.get("status") == "structural_only"
                         and x.get("sha256") == item.get("sha256") and x.get("rows") == item.get("rows")
                         for x in manifest["results"]))
-    return not item.get("snapshot_sha256") and (item.get("source") != "Stooq (personal research only)"
-                or os.environ.get("TMM_ALLOW_STOOQ_PERSONAL") == "1")
+    return not item.get("snapshot_sha256") and (item.get("source") in ("Pubmarks/datasets", "securities-js/market-data (CC BY 4.0)")
+                or (item.get("source") == "Stooq (personal research only)" and os.environ.get("TMM_ALLOW_STOOQ_PERSONAL") == "1"))
 
 def run_batch(symbols, output):
     """Persist partial results and explicit retry queue, never certify missing data."""
@@ -191,6 +191,13 @@ def run_batch(symbols, output):
     try:
         previous = json.loads((output / "batch-summary.json").read_text(encoding="utf-8"))
         cached = {item["symbol"]: item for item in previous["results"] if isinstance(item, dict)}
+    except (OSError, ValueError, KeyError, TypeError):
+        pass
+    # Recover cumulative successes independently of the most recent batch.
+    index = output / "success-index.json"
+    try:
+        prior = json.loads(index.read_text(encoding="utf-8"))
+        cached.update({item["symbol"]: item for item in prior["results"] if isinstance(item, dict)})
     except (OSError, ValueError, KeyError, TypeError):
         pass
     for symbol in dict.fromkeys(symbols):
@@ -209,6 +216,10 @@ def run_batch(symbols, output):
                     pass
             if result is None:
                 result = fetch(symbol, output)
+            cached[symbol] = result
+            tmp_index = output / "success-index.tmp"
+            tmp_index.write_text(json.dumps({"results": list(cached.values())}, indent=2)+"\n", encoding="utf-8")
+            tmp_index.replace(index)
             results.append(result)
             print(json.dumps(result), flush=True)
         except Exception as e:
