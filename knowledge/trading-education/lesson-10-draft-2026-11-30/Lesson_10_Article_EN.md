@@ -28,6 +28,8 @@ KO passes a three-block price contraction rule. Add a requirement for average vo
 
 ## 3. Freeze the range before the reveal
 
+![KO daily candlesticks and share volume. The final block narrows further as average volume rises.](Lesson_10_KO_Market_Chart.png)
+
 Stop at the October 13 SPY close. The final block’s high was **$779.42** and its low was **$775.14**. Write down a one-session test.
 
 - A close strictly above the high counts as an upside exit.
@@ -37,6 +39,8 @@ Stop at the October 13 SPY close. The final block’s high was **$779.42** and i
 **The reveal.** SPY closed October 14 at **$769.60**, **$5.54** below the lower boundary. The prior ranges really did narrow. The upside test failed. If you now redraw the floor at $769.60, that level might help you study the next window. Keep the original verdict in your log. This is Lesson 07’s fixed invalidation level and Lesson 08’s prewritten rule applied to chart patterns. [SPY historical prices](https://stockanalysis.com/etf/spy/history/)
 
 ## 4. Ask a question the next study can answer
+
+![SPY daily candlesticks and share volume. The October 14 close falls below the final block.](Lesson_10_SPY_Market_Chart.png)
 
 “Does contraction lead to a rally?” is too broad to test as written. Start here. With similar prior trends, final widths, and trading hours, does **a sequence of narrower ranges** tell you more than **a final range that is just as narrow**? Record upside exits, downside exits, and cases that stay inside using the same rules and deadline. Then check whether adding a volume condition changes the comparison.
 
