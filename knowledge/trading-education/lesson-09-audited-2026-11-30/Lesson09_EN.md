@@ -20,6 +20,8 @@ Divide the ending close by the starting close and subtract one. All three compar
 
 The tape tells you when price fell and by how much. The filing tells you what the company reported. To say the results missed expectations, you need expectations recorded before publication and measured on the same basis. GAAP and adjusted earnings cannot be compared as if they were the same figure. To estimate the announcement’s contribution to the price move, you would also examine simultaneous news, comparable stocks, and a narrower time window.
 
+Try that with a familiar line: “The bad news was already priced in.” Before the close, write down which news, whose expectation you’re using, when it was recorded, and what would make you withdraw the claim. If a falling stock sends you looking for bad news and a rising stock makes you say the very same news was priced in, either outcome can protect your story. Nickerson’s review of confirmation bias discusses how people favor evidence that fits existing beliefs. The exercise gives your view a chance to fail. [Nickerson’s review](https://pages.ucsd.edu/~mckenzie/nickersonConfirmationBias.pdf)
+
 Price data and company disclosures answer different questions. A copy of the same release on EDGAR and the investor website can help locate the record, but the underlying statement still comes from a single issuer. A second page and a second observation are different things.
 
 ## Practice | Which statement survives?

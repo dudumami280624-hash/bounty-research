@@ -44,6 +44,10 @@ Stop at the October 13 SPY close. The final block’s high was **$779.42** and i
 
 ![SPY daily candlesticks and share volume. The October 14 close falls below the final block.](Lesson_10_SPY_Market_Chart.png)
 
+Move the starting point forward one session and run the same calculation. The SPY blocks now cover October 2–6, 7–9, and 12–14. Their widths are **1.85%, 1.15%, and 1.63%**. The last block expands. October 14 was the outcome in the first exercise. It belongs to the measuring window in the second one, which needs its own later outcome date. Save both calculations and use the window you wrote down first to score the original call.
+
+Give your process and your result separate lines in your journal. For the process, ask whether the start date was written down before the reveal. For the result, record whether the original test passed. Getting the direction right earns no credit for moving the window after the fact.
+
 “Does contraction lead to a rally?” is too broad to test as written. Start here. With similar prior trends, final widths, and trading hours, does **a sequence of narrower ranges** tell you more than **a final range that is just as narrow**? Record upside exits, downside exits, and cases that stay inside using the same rules and deadline. Then check whether adding a volume condition changes the comparison.
 
 This lesson shows how to measure narrowing and how real cases can pass one condition and fail another. It leaves predictive value open. The next time you draw a third contraction, ask yourself one question. **If the later candles were hidden, would I start on the same date and stop at the same point?**

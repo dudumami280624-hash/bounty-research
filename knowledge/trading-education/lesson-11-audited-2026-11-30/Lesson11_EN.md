@@ -28,7 +28,11 @@ Divide income available to common shareholders by diluted weighted-average share
 
 ## Practice | What evidence would change your view?
 
-If gross margin stays high next quarter and cash flow drops, where would you look first? Compare earnings, contract fulfillment, and movements in advance payments. To argue a shortage produced durable returns to shareholders, look for comparable deliveries, continued cash collection, and results on a per-share basis. This case can trace consolidated gross margin, cash flow and reported earnings per share. Product-level contributions and durable value remain open.
+Start with one number. At September 30, AXT disclosed approximately **$293.5 million** in transaction price allocated to remaining performance obligations. Before opening the note, write down how much you think the company expected to recognize in the rest of 2026.
+
+**The reveal.** Management expected about **$15.5 million** in the rest of 2026, **$196.4 million** in 2027, and **$81.6 million** thereafter. The first figure is only **5.28%** of the total. The same note reports about **$179.5 million** in contractual advance payments, of which about **$92.4 million** had been received. The schedule of expected revenue, the amount contractually due in advance, and the amount received each answer a different question. Revenue recognition depends on delivery and transfer of control. [AXT third-quarter 10-Q, revenue recognition](https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm)
+
+If the $293.5 million shaped your first estimate, keep that entry in your notes. Tversky and Kahneman’s anchoring experiment shows how an initial number can influence later estimates. This exercise lets you examine your own reasoning. It does not diagnose the people who traded AXTI. If margin stays high next quarter and cash flow drops, compare deliveries, recognized revenue and advance payments. A claim about durable shareholder returns still needs comparable deliveries, cash collection, and results on a per-share basis. [Tversky and Kahneman’s original paper](https://web.stanford.edu/~jlmcc/Presentations/tversky_kahneman_1974.pdf)
 
 Lesson 09 asked which question each source can answer. Lesson 10 tested the ingredients of a chart pattern separately. Here, the same habit turns an industry story into a set of claims that company filings can support, qualify, or contradict.
 
