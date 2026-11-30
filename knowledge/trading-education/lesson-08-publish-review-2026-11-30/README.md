@@ -20,7 +20,7 @@
 
 # 本轮审阅补充
 
-- [图 08｜NVDA 与 QQQ 反弹保留率](figures/Figure-08.png)，两篇正文第 6 节及独立帖 6。
+- [图 06｜NVDA 与 QQQ 反弹保留率](figures/Figure-06.png)，两篇正文第 6 节及独立帖 6。
 - [行情、SEC 与论文复核记录](Release_Evidence.md)。
 - [前七课复盘与第九课承接](Course_Continuity_01_to_09.md)。
 

@@ -46,7 +46,7 @@ NVDA kept 63.16% of its Nov 20–23 rebound by Nov 27. Over the same dates, QQQ 
 
 **Evidence first.** Educational only.
 
-[NVDA market data](https://stockanalysis.com/stocks/nvda/history/) · [QQQ market data](https://stockanalysis.com/etf/qqq/history/) · [Figure 08](figures/Figure-08.png)
+[NVDA market data](https://stockanalysis.com/stocks/nvda/history/) · [QQQ market data](https://stockanalysis.com/etf/qqq/history/) · [Figure 06](figures/Figure-06.png)
 
 ## 7. Lesson 08 | The number you can’t unsee
 
@@ -54,7 +54,7 @@ NVDA closed at $165.05, then printed two lower closes. Would you describe the ne
 
 **Evidence first.** Educational only.
 
-[NVDA market data](https://stockanalysis.com/stocks/nvda/history/) · [Anchoring study](https://doi.org/10.1126/science.185.4157.1124) · [Figure 06](figures/Figure-06.png)
+[NVDA market data](https://stockanalysis.com/stocks/nvda/history/) · [Anchoring study](https://doi.org/10.1126/science.185.4157.1124) · [Figure 07](figures/Figure-07.png)
 
 ## 8. Lesson 08 | Would your rule let you be wrong?
 
@@ -62,4 +62,4 @@ One simulated breakout prints 2.40× volume on Day 1 and closes back below $100 
 
 **Evidence first.** Educational only.
 
-[Source](https://doi.org/10.1037/1089-2680.2.2.175) · [Figure 07](figures/Figure-07.png)
+[Source](https://doi.org/10.1037/1089-2680.2.2.175) · [Figure 08](figures/Figure-08.png)

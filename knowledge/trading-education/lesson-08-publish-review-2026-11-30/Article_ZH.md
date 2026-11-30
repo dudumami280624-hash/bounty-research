@@ -43,7 +43,7 @@
 
 活跃度、涨跌方向和市场预期回答的是三个问题。相对量告诉你当天比基准忙了多少，前收盘比较告诉你价格向哪边走，预期变化只是可能的解释。假如你认为一则公司公告改变了预期，先记下公告前市场等的是什么，再核对发布时间、正式披露原话与随后的价格。公告可能改善经营前景，股票却下跌，因为价格已经反映了更乐观的预期。缺少这些独立记录时，原因保持待查。
 
-11 月 23 日还说明为什么要看开盘价。2026 年 11 月 23 日，NVIDIA 的复任新闻稿标注美东 08:55，EDGAR 于 08:57:54 接收 8-K。两项记录均早于常规开盘。NVDA 由前收 125.53 美元跳空到 167.04 美元，高开 33.07%，随后从开盘跌 1.19%，收于 165.05 美元。开盘跳空是 41.51 美元，比全天净涨 39.52 美元还大。08:55 是本课查到的最早公开发布记录。日线可以计算多少涨幅已体现在开盘价里。要估计复任消息的独立影响，还需要盘中时序和合适的对照。同一天大盘也上涨。[SEC 接收时间](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/0001045810-26-000090-index.htm) · [事件证据](https://github.com/dudumami280624-hash/bounty-research/blob/2d7ac4bb016a2cfff412ff436e66b43a302748e0/knowledge/trading-education/lesson-08-evidence-validation-2026-11-30/README.md) [SEC 8-K 正文](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm) · [NVIDIA 原始新闻稿](https://www.globenewswire.com/news-release/2026/11/23/3408381/0/en/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director.html)
+11 月 23 日还说明为什么要看开盘价。2026 年 11 月 23 日，NVIDIA 的复任新闻稿标注美东 08:55，EDGAR 于 08:57:54 接收 8-K。两项记录均早于常规开盘。NVDA 由前收 125.53 美元跳空到 167.04 美元，高开 33.07%，随后从开盘跌 1.19%，收于 165.05 美元。开盘跳空是 41.51 美元，比全天净涨 39.52 美元还大。08:55 是本课查到的最早公开发布记录。日线可以计算多少涨幅已体现在开盘价里。要估计复任消息的独立影响，还需要盘中时序和合适的对照。同一天大盘也上涨。[SEC 接收时间](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/0001045810-26-000090-index.htm) · [事件证据](https://github.com/dudumami280624-hash/bounty-research/blob/2d7ac4bb016a2cfff412ff436e66b43a302748e0/knowledge/trading-education/lesson-08-evidence-validation-2026-11-30/README.md) · [SEC 8-K 正文](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm) · [NVIDIA 原始新闻稿](https://www.globenewswire.com/news-release/2026/11/23/3408381/0/en/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director.html)
 
 ## 3. 今天的放量会改变明天的滚动成交量基准
 
@@ -77,9 +77,9 @@ NVDA 由 125.53 涨至 165.05 美元，11 月 27 日收 150.49 美元。涨幅�
 
 统一用可比收盘，并事先写定评价日。原始涨幅接近零时，小幅价格变化也能让这个比例剧烈波动。涨过反弹终点会超过 100%，跌破起点会低于零。把比例和实际美元变化同时记下，避免接近全数保留的一小段上涨显得格外有力。保留率本身也回答不了是否收复更高的价位。本课没有验证任何可用于交易的保留率阈值。
 
-我们用历史回放检验了自设的 50% 阈值。2026 年分段里有六个放量上涨事件，从第二个后续交易日收盘起算，均具备完整的 20 日评价窗口。五个事件在判断时还保留至少一半初始涨幅，后来都上涨；唯一没保住一半的事件后来也上涨。结果全是上涨，这批数据无法判断阈值是否改善方向预测。11 月 23 日的 NVDA 到 25 日保留了 60.15%，但在本课数据截止时，它的 20 日结果还未知。六笔复算表（随本地交付包） · [回放规则及局限](https://github.com/dudumami280624-hash/bounty-research/blob/2d7ac4bb016a2cfff412ff436e66b43a302748e0/knowledge/trading-education/lesson-08-evidence-validation-2026-11-30/README.md)
+我们用历史回放检验了自设的 50% 阈值。2026 年分段里有六个放量上涨事件，从第二个后续交易日收盘起算，均具备完整的 20 日评价窗口。五个事件在判断时还保留至少一半初始涨幅，后来都上涨；唯一没保住一半的事件后来也上涨。结果全是上涨，这批数据无法判断阈值是否改善方向预测。11 月 23 日的 NVDA 到 25 日保留了 60.15%，但在本课数据截止时，它的 20 日结果还未知。 [回放规则及局限](https://github.com/dudumami280624-hash/bounty-research/blob/2d7ac4bb016a2cfff412ff436e66b43a302748e0/knowledge/trading-education/lesson-08-evidence-validation-2026-11-30/README.md)
 
-![图 08 · 固定 11 月 20 日和 23 日收盘，比较之后每个交易日保留的涨幅。横轴按交易日等距排列。](figures/Figure-08.png)
+![图 06 · 固定 11 月 20 日和 23 日收盘，比较之后每个交易日保留的涨幅。横轴按交易日等距排列。](figures/Figure-06.png)
 
 固定 11 月 20 日和 23 日收盘，比较之后每个交易日保留的涨幅。横轴按交易日等距排列。 [NVDA 行情](https://stockanalysis.com/stocks/nvda/history/) · [QQQ 行情](https://stockanalysis.com/etf/qqq/history/)
 
@@ -95,7 +95,7 @@ NVDA 由 125.53 涨至 165.05 美元，11 月 27 日收 150.49 美元。涨幅�
 
 先记录价格背景、相对前收盘的移动、相对量、时段可比性、价格后续表现和否定条件。例如，规则 A 要求从突破日开始连续两天严格收于阻力上方。规则 B 要求次日回测至阻力位或以下、随后严格收于阻力上方。两种规则都需要截止期限。可以在下一轮修改规则，保留旧规则的结果，并在看到下一轮结果前写好新版。
 
-![图 06](figures/Figure-06.png)
+![图 07](figures/Figure-07.png)
 
 把检验结果分成三种。**支持**，原先写下的条件通过。**反对**，发生了预先写明的失败条件。**未决**，现有证据无法判定，例如到期仍未发生所要求的回测。如果看到结果之后想到更好的规则，把原判定留着，再把新版规则用于下一段观察。两条规则可以得出不同结果。
 
@@ -109,14 +109,14 @@ NVDA 由 125.53 涨至 165.05 美元，11 月 27 日收 150.49 美元。涨幅�
 |**Verification · 验证证据**|后续哪种价格表现算支持、反对或未决？何时验收？|
 |**Revision · 修正认知**|判断该改哪里？哪些事实保留？哪些解释仍缺独立证据？|
 
-以 NVDA 为例，能看到的是当月仍跌的背景下出现了放量反弹。预期重估和下跌后的短期反弹都是值得调查的解释。若用连续两日严格收于教学价位 160 美元以上作为检验，首日通过，次日失败。该修正的是「价格在这个层面维持了反弹」的短期判断，原先的 +31.48% 和 2.72 倍仍然保留。160 美元是事后选出的教学价位，这项价格检验也不能判定是哪一种机制驱动交易。可以用[五步练习表](Volume_Evidence_Worksheet.md)走一遍。
+以 NVDA 为例，能看到的是当月仍跌的背景下出现了放量反弹。预期重估和下跌后的短期反弹都是值得调查的解释。若用连续两日严格收于教学价位 160 美元以上作为检验，首日通过，次日失败。该修正的是「价格在这个层面维持了反弹」的短期判断，原先的 +31.48% 和 2.72 倍仍然保留。160 美元是事后选出的教学价位，这项价格检验也不能判定是哪一种机制驱动交易。可以用[五步练习表](https://github.com/dudumami280624-hash/bounty-research/blob/memory/the-market-mind-daily/knowledge/trading-education/lesson-08-publish-review-2026-11-30/Volume_Evidence_Worksheet.md)走一遍。
 
 ### 做个练习
 
-![图 07](figures/Figure-07.png)
+![图 08](figures/Figure-08.png)
 
 A 的 RVOL 最高，但两项规则均失败。B 两项都通过。C 通过两次收盘规则，次日却没有回测 100 美元，所以规则 B 到期仍未确认。假如你事先选的是规则 B，看到 C 的收盘创新高之后，你还会给出同样的判定吗？
 
 **Evidence first.** 本文仅供教育用途，不构成投资建议。
 
-参阅[数据核验](Data_Verification.md)、[逐项复算](Calculation_Trace.md)和[论文研究](Research_and_Sources.md)。
+参阅[数据核验](https://github.com/dudumami280624-hash/bounty-research/blob/memory/the-market-mind-daily/knowledge/trading-education/lesson-08-publish-review-2026-11-30/Data_Verification.md)、[逐项复算](https://github.com/dudumami280624-hash/bounty-research/blob/memory/the-market-mind-daily/knowledge/trading-education/lesson-08-publish-review-2026-11-30/Calculation_Trace.md)和[论文研究](https://github.com/dudumami280624-hash/bounty-research/blob/memory/the-market-mind-daily/knowledge/trading-education/lesson-08-publish-review-2026-11-30/Research_and_Sources.md)。

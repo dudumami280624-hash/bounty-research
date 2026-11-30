@@ -1,13 +1,13 @@
 # Lesson 08｜第 6 节配图与来源复核
 
-复核日期 2026-11-30，交易日期按美东时间。图 08 使用历史表的 Close，按交易日等距绘制。所有图值用未四舍五入的中间结果，从 [逐日计算记录](evidence/Retention_Path.csv) 复算。11 月 23 日为两个序列共同的 100% 起点，11 月 26 日休市，11 月 27 日在 13:00 ET 提前收市。该图只描述已发生的价格路径。[NYSE 交易日历](https://www.nyse.com/trade/hours-calendars) · [Nasdaq 通知](https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-69)
+复核日期 2026-11-30，交易日期按美东时间。图 06 使用历史表的 Close，按交易日等距绘制。所有图值用未四舍五入的中间结果，从 [逐日计算记录](evidence/Retention_Path.csv) 复算。11 月 23 日为两个序列共同的 100% 起点，11 月 26 日休市，11 月 27 日在 13:00 ET 提前收市。该图只描述已发生的价格路径。[NYSE 交易日历](https://www.nyse.com/trade/hours-calendars) · [Nasdaq 通知](https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-69)
 
 | 标的 | 11/20 起点 | 11/23 反弹收盘 | 11/24 收盘 · 保留率 | 11/25 收盘 · 保留率 | 11/27 收盘 · 保留率 |
 |---|---:|---:|---:|---:|---:|
 | NVDA | $125.53 | $165.05 | $155.38 · 75.53% | $149.30 · 60.15% | $150.49 · 63.16% |
 | QQQ | $608.45 | $651.03 | $638.10 · 69.63% | $633.93 · 59.84% | $650.99 · 99.91% |
 
-三源历史表显示一致的十个收盘价。Stock Analysis 与 Investing.com 使用直接打开的历史表，Yahoo Finance 使用可读取的搜索索引历史表。第 6 条中英文独立帖并列 NVDA、QQQ 行情，配图改为图 08。第 7 条两种语言同时附 NVDA 行情与锚定研究。[Stock Analysis NVDA](https://stockanalysis.com/stocks/nvda/history/) · [Stock Analysis QQQ](https://stockanalysis.com/etf/qqq/history/) · [Yahoo NVDA](https://finance.yahoo.com/quote/NVDA/history/) · [Yahoo QQQ](https://finance.yahoo.com/quote/QQQ/history/) · [Investing.com NVDA](https://www.investing.com/equities/nvidia-corp-historical-data) · [Investing.com QQQ](https://www.investing.com/etfs/powershares-qqqq-historical-data)
+三源历史表显示一致的十个收盘价。Stock Analysis 与 Investing.com 使用直接打开的历史表，Yahoo Finance 使用可读取的搜索索引历史表。第 6 条中英文独立帖并列 NVDA、QQQ 行情，配图改为图 06。第 7 条两种语言同时附 NVDA 行情与锚定研究。[Stock Analysis NVDA](https://stockanalysis.com/stocks/nvda/history/) · [Stock Analysis QQQ](https://stockanalysis.com/etf/qqq/history/) · [Yahoo NVDA](https://finance.yahoo.com/quote/NVDA/history/) · [Yahoo QQQ](https://finance.yahoo.com/quote/QQQ/history/) · [Investing.com NVDA](https://www.investing.com/equities/nvidia-corp-historical-data) · [Investing.com QQQ](https://www.investing.com/etfs/powershares-qqqq-historical-data)
 
 - QQQ 11 月 24 日三源均为开 $640.04、高 $648.00、低 $631.15、收 $638.10，较前收 $651.03 跌 1.9861%。三源成交量分别为 57,682,101 股、57,682,100 股及 57.68M。以主源前 20 个已收盘交易日总量 1,194,853,506 ÷ 20 为分母，RVOL 为 0.965509×。保留一股显示差。详见 [计算核验](Calculation_Trace.md)。
 - NVDA 11 月 27 日三源收盘同为 $150.49。Stock Analysis 为 185,290,234 股，Yahoo 为 185,759,600 股，Investing.com 显示 185.76M。前两源相差 469,366 股，以主源为基准差 0.2533%。差异成因未确认。三源显示一致无法证明底层数据商相互独立。全样本覆盖边界见 [数据核验](Data_Verification.md)。

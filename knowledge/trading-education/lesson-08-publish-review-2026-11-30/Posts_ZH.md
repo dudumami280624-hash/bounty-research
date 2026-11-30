@@ -46,7 +46,7 @@ NVDA 11 月 20 日至 23 日的涨幅，到 27 日保留了 63.16%。QQQ 同窗�
 
 **Evidence first.** 仅供教育用途。
 
-[NVDA 行情](https://stockanalysis.com/stocks/nvda/history/) · [QQQ 行情](https://stockanalysis.com/etf/qqq/history/) · [图 08](figures/Figure-08.png)
+[NVDA 行情](https://stockanalysis.com/stocks/nvda/history/) · [QQQ 行情](https://stockanalysis.com/etf/qqq/history/) · [图 06](figures/Figure-06.png)
 
 ## 7. 第 08 课｜你忘不掉的那个价格
 
@@ -54,7 +54,7 @@ NVDA 收在 165.05 美元之后连续两日收得更低。没有先看到 165.05
 
 **Evidence first.** 仅供教育用途。
 
-[NVDA 行情](https://stockanalysis.com/stocks/nvda/history/) · [锚定研究](https://doi.org/10.1126/science.185.4157.1124) · [图 06](figures/Figure-06.png)
+[NVDA 行情](https://stockanalysis.com/stocks/nvda/history/) · [锚定研究](https://doi.org/10.1126/science.185.4157.1124) · [图 07](figures/Figure-07.png)
 
 ## 8. 第 08 课｜你的规则允许你判断错吗
 
@@ -62,4 +62,4 @@ NVDA 收在 165.05 美元之后连续两日收得更低。没有先看到 165.05
 
 **Evidence first.** 仅供教育用途。
 
-[来源](https://doi.org/10.1037/1089-2680.2.2.175) · [图 07](figures/Figure-07.png)
+[来源](https://doi.org/10.1037/1089-2680.2.2.175) · [图 08](figures/Figure-08.png)
