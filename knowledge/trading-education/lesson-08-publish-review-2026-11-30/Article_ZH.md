@@ -43,7 +43,7 @@
 
 活跃度、涨跌方向和市场预期回答的是三个问题。相对量告诉你当天比基准忙了多少，前收盘比较告诉你价格向哪边走，预期变化只是可能的解释。假如你认为一则公司公告改变了预期，先记下公告前市场等的是什么，再核对发布时间、正式披露原话与随后的价格。公告可能改善经营前景，股票却下跌，因为价格已经反映了更乐观的预期。缺少这些独立记录时，原因保持待查。
 
-11 月 23 日还说明为什么要看开盘价。EDGAR 在正常开盘前接收了披露黄仁勋复任的文件。NVDA 由前收 125.53 美元跳空到 167.04 美元，高开 33.07%，随后从开盘跌 1.19%，收于 165.05 美元。开盘跳空是 41.51 美元，比全天净涨 39.52 美元还大。接收时间无法证明消息首次公开的时间，也无法分离它对股价的独立影响。同一天大盘也上涨。[SEC 接收时间](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/0001045810-26-000090-index.htm) · [事件证据](https://github.com/dudumami280624-hash/bounty-research/blob/2d7ac4bb016a2cfff412ff436e66b43a302748e0/knowledge/trading-education/lesson-08-evidence-validation-2026-11-30/README.md) [SEC 8-K 正文](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm)
+11 月 23 日还说明为什么要看开盘价。2026 年 11 月 23 日，NVIDIA 的复任新闻稿标注美东 08:55，EDGAR 于 08:57:54 接收 8-K。两项记录均早于常规开盘。NVDA 由前收 125.53 美元跳空到 167.04 美元，高开 33.07%，随后从开盘跌 1.19%，收于 165.05 美元。开盘跳空是 41.51 美元，比全天净涨 39.52 美元还大。08:55 是本课查到的最早公开发布记录。日线可以计算多少涨幅已体现在开盘价里。要估计复任消息的独立影响，还需要盘中时序和合适的对照。同一天大盘也上涨。[SEC 接收时间](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/0001045810-26-000090-index.htm) · [事件证据](https://github.com/dudumami280624-hash/bounty-research/blob/2d7ac4bb016a2cfff412ff436e66b43a302748e0/knowledge/trading-education/lesson-08-evidence-validation-2026-11-30/README.md) [SEC 8-K 正文](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm) · [NVIDIA 原始新闻稿](https://www.globenewswire.com/news-release/2026/11/23/3408381/0/en/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director.html)
 
 ## 3. 今天的放量会改变明天的滚动成交量基准
 
