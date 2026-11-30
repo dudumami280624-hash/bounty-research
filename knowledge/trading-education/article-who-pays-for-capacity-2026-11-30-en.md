@@ -34,6 +34,8 @@ Before you read the answer, put the customer deal, the $588 million, and the $55
 
 **Answer.** The customer deal confirms a business relationship. The release doesn't give a cash amount. The $588 million is net cash from a completed stock sale, alongside about 5.7 million shares issued. The $550 million is the ceiling on a new program. If you added the last two figures and wrote down $1.138 billion in cash received, strike out that total. [AAOI earnings release](https://www.sec.gov/Archives/edgar/data/1158114/000168316826008351/aaoi_ex9901.htm), [September 10-Q](https://www.sec.gov/Archives/edgar/data/1158114/000143774926035282/aaoi20260930_10q.htm), [November 17 filing](https://www.sec.gov/Archives/edgar/data/1158114/000110465926129055/tm2629531d2_8k.htm)
 
+Keep your first answer. If you treated the ceiling as cash received, write down the words you skipped. The next time you read another company's financing announcement, pause before opening the cash flow statement. Do you know what the company is allowed to raise, or what it has actually received? When you review your notes, check whether you made the same mistake again.
+
 The next time a company announces a big customer, ask yourself one question. **If that customer's payment arrives a quarter late, who keeps the expansion going?** Start with the contract, the cash flow statement, and the share count.
 
 **The Market Mind | Evidence first.**  
