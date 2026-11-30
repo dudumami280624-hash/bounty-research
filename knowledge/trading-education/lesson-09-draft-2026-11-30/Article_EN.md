@@ -28,9 +28,13 @@ Closing-price cross-checks. [Yahoo Finance NVDA](https://finance.yahoo.com/quote
 
 **Use the week to check structure.** NVDA finished nearly 20% above its previous Friday close. Ask whether it also reclaimed a weekly area you had identified, and what would count as holding that area if price returned. Lesson 06 taught us to wait for the bars our rule requires. Lesson 07 separated touching an area, reclaiming it, and holding it on a later test.
 
+Go back one more week. NVDA's Friday closes on November 13, 20, and 27 were **$162.85 → $125.53 → $150.49**. The last close was higher than the previous Friday and still 7.59% below the Friday before that. NVDA had also closed at $165.05 on Monday, November 23. By Friday it was down 8.82% from that close. The week gained ground while the stock gave ground after Monday. If your weekly test required reclaiming $162.85 at Friday's close, Monday cleared the price and Friday fell short. The earlier close is a reference for this example. Whether it acts as resistance would require a separate test. [NVDA historical prices](https://stockanalysis.com/stocks/nvda/history/)
+
 **Use the day to define the next test.** Turn your view into a question with a deadline. Will the next regular-session close finish above a stated reference? Write down the price, whether you need a close or an intraday touch, and when the test expires. The result updates the daily judgment. A monthly judgment has its own evidence and deadline.
 
 Agreement across time frames can be informative, too. Apple was up across all three windows. Each starting close was below the same ending close, and the windows overlap. **One move can show up on three charts. Counting it three times gives you a false sense of corroboration.**
+
+The NVDA arithmetic makes the overlap visible. From October's close through November 20, the stock fell 38.66%. It then gained 19.88% from the lower base. Multiply the two price ratios and you get the month-to-date loss of 26.46% at the cutoff. The weekly gain is already inside that result. The reason to look at both horizons is to recover the path a single return hides.
 
 ## 3. Notice when you want to change the chart
 
@@ -40,6 +44,8 @@ Sometimes a different time frame really does help. Keep two entries in your note
 
 1. What time frame did the original judgment use, and what happened by its deadline?
 2. What different question does the new time frame answer, and what would disprove that new idea?
+
+Nickerson's review of confirmation bias describes how people seek or interpret evidence in ways that favor existing beliefs. The chart you switch to can make the inconvenient result easier to ignore. Use that possibility to examine your own notes. The NVDA prices alone offer no diagnosis of anyone's motives. [Nickerson (1998)](https://doi.org/10.1037/1089-2680.2.2.175)
 
 Volume can give the weekly move useful context. Thanksgiving week had fewer sessions, including an early close, so compare equivalent time periods before drawing conclusions from volume. To decide whether price reclaimed the area, apply the price test you wrote down.
 
@@ -57,4 +63,3 @@ The next time you say the trend changed, finish the thought. **On which time fra
 
 **The Market Mind | Evidence first.**  
 Educational material only. It does not constitute investment advice.
-
