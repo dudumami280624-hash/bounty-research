@@ -16,11 +16,13 @@ Put AAOI alongside AXT, an upstream supplier. For both companies, take operating
 | Cash spent on property, plant and equipment | 702.149 | 22.579 |
 | Operating cash flow less that spending | **−778.802** | **78.189** |
 
+AAOI's $702.149 million was capital spending. The company reports it under investing activities, outside operating cash flow.
+
 AAOI used cash in its operations and spent more on equipment. AXT brought in more cash from operations than it spent on those purchases. Did that mean AXT paid for everything on its own? Check the financing section. Over those nine months, AAOI received about $1.59 billion in net proceeds from common stock sales. AXT received about $602 million from stock issuance and option exercises, net of issuance costs. Both companies raised money through equity. [AAOI cash flow statement](https://www.sec.gov/Archives/edgar/data/1158114/000143774926035282/aaoi20260930_10q.htm), [AXT cash flow statement](https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm)
 
 Two details matter here. The AAOI offering that ended October 1 crossed the September reporting cutoff, so adding the entire $588 million to the nine-month figure could double-count proceeds. And AXT disclosed that customers had already advanced about $92.4 million by September 30. That's cash in hand tied to future deliveries, and some unused amounts may be refundable. The filings identify who put money into the companies. They don't show how much of each dollar went into any one production line. [AAOI subsequent events](https://www.sec.gov/Archives/edgar/data/1158114/000143774926035282/aaoi20260930_10q.htm), [AXT revenue recognition note](https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm)
 
-That changes what I'd ask about growth. When investors supply the cash, check how many new shares will share in future earnings. When a customer pays up front, check what the company still has to deliver. Then ask what is left per share once the capacity is running.
+That changes what I'd ask about growth. When investors supply the cash, check the price they paid and how many shares the company actually sold. For the same amount raised, a lower average sale price means issuing more shares. To measure how much an existing ownership stake was diluted, compare the new shares with the shares already outstanding. When a customer pays up front, check what the company still has to deliver. Then ask what is left per share once the capacity is running.
 
 ## Try it on the three headlines
 
