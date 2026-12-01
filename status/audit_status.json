@@ -1,7 +1,7 @@
 {
-  "time_utc": "2026-11-30T15:21:07.079370+00:00",
-  "workflow_run_id": "46449016599",
-  "workflow_sha": "3389b438ecf8ad31dbedbb8365312a0a478a4ccb",
+  "time_utc": "2026-12-01T06:49:44.349886+00:00",
+  "workflow_run_id": "46593278936",
+  "workflow_sha": "5797d9b0999d2ac2333a2d36995cff6f2f4d7c03",
   "note": "Static triage flags are NOT verified vulnerabilities.",
   "reports": {
     "global_bounties.json": {
@@ -192,7 +192,7 @@
     "lead_verification.json": {
       "present": true,
       "lead_count": 12,
-      "related_sandbox_test_leads": 0,
+      "related_sandbox_test_leads": 1,
       "finding_specific_pocs_executed": 1,
       "verified_vulnerabilities": 0,
       "ready_to_submit": 0,
@@ -225,17 +225,17 @@
           "id": "1429588799f6",
           "check": "reentrancy-no-eth",
           "scope_relevance": "direct_in_scope_source",
-          "poc_status": "finding_specific_real_token_condition_excluded",
+          "poc_status": "not_executed",
           "verified": false,
-          "reason": "Actual deployed tZEN approve on Horizen local fork did not callback spender; token-callback prerequisite for surrogate-path reentry is absent"
+          "reason": "Surrogate constructor path requires actual-token callback validation on the authorized local fork"
         },
         {
           "id": "8e48c2a2804a",
           "check": "reentrancy-no-eth",
           "scope_relevance": "direct_in_scope_source",
-          "poc_status": "finding_specific_real_token_condition_excluded",
+          "poc_status": "related_sandbox_test_not_finding_specific",
           "verified": false,
-          "reason": "Actual deployed tZEN transfer on Horizen local fork did not callback receiver; synthetic malicious-token reentry prerequisite is absent"
+          "reason": "Related synthetic callback test passed, but production tZEN callback condition has not yet been checked"
         },
         {
           "id": "20f0b85eac0b",
@@ -351,7 +351,7 @@
     },
     "official_scope_status.json": {
       "present": true,
-      "verified_at_utc": "2026-11-30T15:19:48.607299+00:00",
+      "verified_at_utc": "2026-12-01T06:48:28.008348+00:00",
       "program": "Horizen",
       "scope_url": "https://immunefi.com/bug-bounty/horizen/scope/",
       "verified_count": 1,
@@ -368,37 +368,21 @@
     },
     "deployment_fork_results.json": {
       "present": true,
-      "execution": "passed",
+      "execution": "error",
       "chain_id": 2651420,
       "source_commit": "ab92502e9da98784dfe3bd3ef933d4e9345ff628",
-      "tests_passed": 7,
+      "tests_passed": 0,
       "tests_expected": 7,
-      "real_deployment_state_checked": true,
+      "real_deployment_state_checked": false,
       "real_world_exploit_verified": false,
       "any_public_chain_transaction_broadcast": false,
-      "returncode": 0,
-      "error_type": null,
-      "fork_block_number": 32463365,
-      "fork_block_hash": "0x5908c2d37daeec34105a75da3cf4661cf5e0cfb80b8cd5f00c2042af775f6d8a",
-      "deployment_code": {
-        "token": {
-          "address": "0xb06EC4ce262D8dbDc24Fac87479A49A7DC4cFb87",
-          "bytes": 12539,
-          "runtime_sha256": "1bcc5f5d9be6b9c4c3884bb398e602f4bd63efab29f594dd9f8dd2197e0ba4e6"
-        },
-        "staker": {
-          "address": "0x6BF7CF29a8bcE11Aa62Cf593d165C244fA4d3E31",
-          "bytes": 16818,
-          "runtime_sha256": "fd909fc4dba2a73182449434afe2e006df9ebb39e349224e8e378523358e6b35"
-        },
-        "accumulator": {
-          "address": "0x06f5555fee73EDdc385b6d76FE00DB2D96ccDaE8",
-          "bytes": 3889,
-          "runtime_sha256": "82a63de681fb8f623276c75d46d6d758233a4faf5b8c3606849f5cde96049889"
-        }
-      },
-      "deployment_source_match_verified": false,
-      "log_excerpt": "Compiling 26 files with Solc 0.8.28\nSolc 0.8.28 finished in 4.46s\nCompiler run successful!\n\nRan 7 tests for test/HorizenDeploymentFork.t.sol:HorizenDeploymentForkTest\n[PASS] test_RealFork_ActualTokenApproveDoesNotCallbackSpender() (gas: 225612)\n[PASS] test_RealFork_ActualTokenPrincipalCannotBeStolenViaWithdraw() (gas: 803606)\n[PASS] test_RealFork_ActualTokenTransferDoesNotCallbackReceiver() (gas: 439403)\n[PASS] test_RealFork_OfficialContractsHaveRuntimeBytecode() (gas: 13800)\n[PASS] test_RealFork_RewardWindowCannotBeBypassedEarly() (gas: 45212)\n[PASS] test_RealFork_StakeAndRewardShareActualToken() (gas: 34822)\n[PASS] test_RealFork_UnknownAccountCannotNotifyReward() (gas: 40604)\nSuite result: ok. 7 passed; 0 failed; 0 skipped; finished in 3.40ms (5.86ms CPU time)\n\nRan 1 test suite in 10.83ms (3.40ms CPU time): 7 tests passed, 0 failed, 0 skipped (7 total tests)\n"
+      "returncode": null,
+      "error_type": "RuntimeError",
+      "fork_block_number": null,
+      "fork_block_hash": null,
+      "deployment_code": null,
+      "deployment_source_match_verified": null,
+      "log_excerpt": ""
     },
     "frontend_scope_results.json": {
       "present": true,
