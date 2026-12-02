@@ -195,3 +195,25 @@ The Market Mind 是用户自主创立的原创免费股票教育品牌。以全�
 交稿前用原帖与证据逐句核对，删掉术语堆叠、虚构经历、无根据的预测和结尾套话。把理由留在中文说明里，英文回复尽量只留一个重点。用户指出稿子有模板感时，重新检验第三项，必要时撤回候选。用户自己决定是否发布。
 
 百万回复是研究目标。公开候选、核过直接回复对象的样本、核过事实且可作范例的样本分别记录。采用这套条件无需等待样本达到目标。
+
+## 2026-12-02｜财务核对与英文编辑
+
+适用于课程、财报解读、X 文章和回复。按现有原创与回复审核流程执行。先确认读者要解决的问题，再核对数字，最后编辑英文。编辑时发现证据或回答方向有缺口，回到核验阶段。
+
+### 财务核对
+
+- 核心数字记录原始文件和可定位的段落或表格、披露日期、对应财务期间、单位和货币、口径与比较基准。股票行情注明交易日、市场时区及盘中或收盘。财报注明同比或环比、GAAP 或非 GAAP、总公司或分部。固定比较口径再复算，最后一步统一四舍五入。
+- 分开记录实际业绩、管理层旧指引、管理层新指引、当时的市场共识，以及我们自己计算的情景。财报涨跌可对比去年同期、上一季度或公司旧指引。写出比较对象，避免把某种比较误写成另一种比较。说超预期前，辨明指的是哪一份指引或哪个带日期的共识。
+- 写订单、担保、预付款、融资额度、收入或现金时，沿同一份原始披露核对触发条件和到账、交付或确认时点。指标定义或业务分类变了，保存原分类并说明可比性。多个来源有出入，记录分歧。缺少可比数字时留空或直说未知。
+- 财报事实以公司公告、SEC 申报及有明确发言人的电话会原话为依据。遇到会计概念先查 SEC 指南，需要解释报表如何衔接或如何估值时查 Damodaran 的课程，再回到公司的具体披露。复算结果不能代替未披露的数据。
+- 示例：MongoDB 的 Atlas 第三季同比增长 29% 是实际值，第四季约 26% 是管理层指引，全年从 27% 上调到约 28% 是相对于此前全年指引的修订。各自有自己的比较基准。以前超出指引的幅度只能用于明确注明条件的情景。 [MongoDB 管理层说明](https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/q3managementcommentary-leg.htm)
+
+参考：[OpenAI Financials Normalizer](https://github.com/openai/plugins/blob/main/plugins/public-equity-investing/skills/financials-normalizer/SKILL.md) · [Anthropic Earnings Analysis](https://github.com/anthropics/financial-services/blob/main/plugins/vertical-plugins/equity-research/skills/earnings-analysis/SKILL.md) · [SEC 财报指南](https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements) · [Damodaran 会计课](https://pages.stern.nyu.edu/adamodar/New_Home_Page/webcastacctg.htm)。
+
+### 英文编辑
+
+- 先按「可发回复的交付条件」确认我接的是原帖哪句话、读者能多知道什么。回复开头直接接原话。一个证据或判断一两句能说完，就在那里结束。美式英文用具体主语和动词，删掉读者已经知道的背景、重复收尾、硬凑的并列、营销腔和格式模板。
+- 保留用户本来的判断和语气。正文前后对照核验数字、单位、日期、引文、出处和不确定性，不能为了顺口把条件写成结果，或者删掉让结论成立的限定词。只改有问题的句子，避免把所有回复改成同一种声音。
+- 编辑规则只用于清楚地表达已核验的内容。答非所问就回到原帖重选切入点。出现 X 账号受限反馈时，先核对提示或可见性，继续研究和留稿，暂停推荐发布，直到限制状态查清。
+
+参考：[blader/humanizer](https://github.com/blader/humanizer/blob/main/SKILL.md)。
