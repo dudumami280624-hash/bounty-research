@@ -296,3 +296,9 @@ GitHub 私有仓库：dudumami280624-hash/bounty-research
 2026-12-02 The Market Mind: add topic distillation for English X Articles, with public source index (36 articles from 36 accounts, 13 contest-window entries), selected comparison cases, and a same-session fidelity record. Independent blind validation and platform activation remain unverified.
 
 下次有 X 长文或百万样本对照任务，先读 [主题入口](.agents/skills/market-mind-x-article-distillation/SKILL.md) 和现行编辑规则。继续工作时选择尚未核过的案例，复查相近帖龄的账号对照。
+
+## 2026-12-03｜The Market Mind X 长文复核
+
+2026-12-03 The Market Mind: finished 36 full-text structural notes, added the five-station publishing workflow, and recorded an independent blind tie (8/10 each). Explicit entrypoint consumption passed. CLI discovery blocked before initialization with `Could not find home directory`.
+
+See [verification record](.agents/skills/market-mind-x-article-distillation/FIDELITY.md).

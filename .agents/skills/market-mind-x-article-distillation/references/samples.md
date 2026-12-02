@@ -4,6 +4,8 @@
 
 正文块数来自富文本。分节数只计算作者在编辑器中设置为标题的文字块。媒体条目数不含封面。文章写法与影响力只适合观察，本样本无法建立因果。
 
+2026-12-03 更新。36 篇的写法复核见[逐篇拆解](article-audit.md)。
+
 ## @beaverd · Deloitte, a $74 billion cancer metastasized across America
 
 [48,980,938 浏览 · X 原帖](https://x.com/beaverd/status/2013366996180574446) · 109,759 粉（核对时） · 23 正文块 · 0 正文媒体条目 · 赛事窗口
