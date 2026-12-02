@@ -290,3 +290,9 @@ GitHub 私有仓库：dudumami280624-hash/bounty-research
 - Added `tools/scrapling/` dependency, offline HTML intake adapter, test and manually triggered workflows.
 - Integration boundary: candidate public-page metadata only; no live scraping, no scope verification, no vulnerability verification, no report submission.
 - Existing `audit.yml` unchanged. GitHub Actions installation and test success have not yet been confirmed.
+
+## 2026-12-02｜The Market Mind X 长文主题蒸馏
+
+2026-12-02 The Market Mind: add topic distillation for English X Articles, with public source index (36 articles from 36 accounts, 13 contest-window entries), selected comparison cases, and a same-session fidelity record. Independent blind validation and platform activation remain unverified.
+
+下次有 X 长文或百万样本对照任务，先读 [主题入口](.agents/skills/market-mind-x-article-distillation/SKILL.md) 和现行编辑规则。继续工作时选择尚未核过的案例，复查相近帖龄的账号对照。

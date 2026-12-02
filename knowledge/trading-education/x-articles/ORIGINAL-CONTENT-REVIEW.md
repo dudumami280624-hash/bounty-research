@@ -228,3 +228,7 @@ The Market Mind 是用户自主创立的原创免费股票教育品牌。以全�
 4. **发布后按可比样本复盘。** 记录发布时间、格式和发后约 24 小时可见的浏览、收藏、引用及关注等数据，与近期同类内容对照。记录读者引用了哪项发现、追问了什么，再据此调整下一篇。用户决定是否以及何时发布。没有可见数据就标明缺项。
 
 **查重案例 · Marvell × Google。** 2026-12-02 核查 The Market Mind 公开时间线 5 页、90 条可见条目及索引，未看到同题。这个范围不能覆盖所有历史帖子、未公开草稿和删除帖。外部已有 8 月对每 5 亿美元归属一批股份及 1,200 亿美元全部业绩归属门槛的解读，也已有 12 月对 81 亿美元授予日估值、营收抵减和 10 月 31 日未归属的同角度报道。现稿保留为教学草稿，围绕相同数字的发稿候选先暂停。 [原始 8-K](https://www.sec.gov/Archives/edgar/data/1835632/000119312526356217/d412696d8k.htm) · [原始 10-Q](https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm) · [Futurum 的 8 月解读](https://futurumgroup.com/insights/marvell-attaches-across-googles-tpu-stack-with-a-warrant-vesting-toward-120b/) · [Finsee 的 X 财报帖](https://x.com/Finsee_main/status/2127881032984650140)
+
+## 2026-12-02｜跨作者长文案例的调用入口
+
+执行重点 X 长文、百万样本对照、长文修订或复盘前，读取 [The Market Mind 主题蒸馏](../../../.agents/skills/market-mind-x-article-distillation/SKILL.md) 的对应步骤，按需打开案例和样本索引。索引的全文获取、案例细读和独立验证分别记数。

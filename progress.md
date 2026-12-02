@@ -11,3 +11,5 @@
 第一季10个实际文件已上传到当前账号 ChatGPT Library `/Angkor_Film/Season_01/` 并通过列表确认名称和字节数（含153075712字节第一集MP4）。GitHub新增 `film/angkor/manifests/SEASON_01_ARCHIVE_STATUS_2026-10-20.md` 记录精确状态。**注意：这不等于GitHub二进制文件备份；也未完成Library回读哈希校验或MP4可播放性验证。LOCKED PNG仍未恢复。**
 
 - 2026-10-21 Scrapling: added isolated dependency, smoke workflow, offline bounty HTML intake adapter, tests and separate workflow. GitHub Actions execution not yet verified. Existing audit workflow unchanged; no live collection or verified findings.
+
+- 2026-12-02 The Market Mind: add topic distillation for English X Articles, with public source index (36 articles from 36 accounts, 13 contest-window entries), selected comparison cases, and a same-session fidelity record. Independent blind validation and platform activation remain unverified. Local checks via Python passed for frontmatter, reference paths, unique authors, contest flags, separation of three reserved samples from the core and casebook, and the Marvell comparison arithmetic.
