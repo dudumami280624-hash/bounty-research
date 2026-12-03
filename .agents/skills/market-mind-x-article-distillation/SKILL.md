@@ -7,6 +7,10 @@ description: Develop or review evidence-led English X Articles for The Market Mi
 
 目标是交付一篇读者能转述发现、沿原文核对、在下次投资决策中复用的文章。百万浏览是待验证的传播目标。
 
+## 本号编辑章程
+
+写作与发前复核先读 [账号内容章程与日常研究工作流](../../../knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md)。用其中的英文语气、首行示例、六项验收与独立推广检查，并在开写前回看相近已发稿及复盘。
+
 ## 决定值不值得写
 
 1. 列本号最接近的已发稿、外部最接近的英文原帖、权威原始文件。按「问题、所用证据、文章结论」三项查重。标题换了但三项都重合，暂停原角度。能新增复算、改变判断的限定条件或可复用的实践，写成一句再决定发什么。

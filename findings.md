@@ -18,3 +18,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-03｜保存 The Market Mind 核心公式
 
 用户原句已存入[五站流程](.agents/skills/market-mind-x-article-distillation/references/distribution.md#核心公式)，写作入口同步收录。
+
+## 2026-12-04｜The Market Mind 编辑章程与工作流
+
+[账号内容章程与日常研究工作流](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md) 固定“用原始披露解释投资者含义”的主线。Salesforce 的 125% 使用混合统计范围，80% 使用重算后的同口径基数；不能仅据此推断有机增长或变现。

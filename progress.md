@@ -23,3 +23,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-03｜保存 The Market Mind 核心公式
 
 用户原句已存入[五站流程](.agents/skills/market-mind-x-article-distillation/references/distribution.md#核心公式)，写作入口同步收录。
+
+## 2026-12-04｜The Market Mind 编辑章程与工作流
+
+将本地工作稿整合为[账号内容章程与日常研究工作流](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md)，在长文技能和跨会话规则中建立读取入口。内容检查覆盖六类首行、五站传播、六项发稿验收、独立推广判断及 Salesforce 原文复算。尚待真实读者数据和独立模型复核。

@@ -9,6 +9,10 @@ Updated: 2026-11-22. This is a project handoff document, not a claim that any ta
 - Aim for usable, original, evidence-grounded English lessons in beginner → intermediate → advanced order.
 - User wants **real progress every hour**, not an hourly repeat of the same blocker or an hourly status-only report.
 
+## 账号内容执行入口（2026-12-04）
+
+处理英文 X 主帖、回复、Article、配图或推广复盘时，先读 [账号内容章程与日常研究工作流](x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md)。其中收录定位、英文语气、六类开头、五站传播检查、发前六项验收和 Salesforce 复算案例。既有共同公约与 X 编辑规则继续作为上位依据。
+
 ## Non-blocking execution loop
 1. Inspect current GitHub state, latest real Actions runs/logs, extraction state, catalog, and outstanding queues.
 2. Select a concrete, feasible improvement; actually implement it, run available tests, and commit to the appropriate branch.
