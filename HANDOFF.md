@@ -314,3 +314,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-04｜接入 Stock Analysis For Quant 全部资料
 
 [资料入口](knowledge/trading-education/source-files/lastancientone-stock-analysis/README.md)收录六个工具目录和蜡烛图索引。固定上游版本 `df4bd3c58d7184db4848965b14f5b6930e1a8e9e`。本地用子模块命令或获取上游 ZIP，见入口。Notebook 尚未运行，原文规则与案例尚待独立核实。
+
+## 2026-12-04 Stock Analysis For Quant 完整文件入库
+
+上游全部文件位于 knowledge/trading-education/source-files/lastancientone-stock-analysis/upstream/。用 git rev-parse HEAD:knowledge/trading-education/source-files/lastancientone-stock-analysis/upstream 对照上游树哈希 2793aaedcd664c3aa4c4ebbb6f5d022508273159。

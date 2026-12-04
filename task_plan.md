@@ -34,3 +34,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 
 - [x] 核对上游 MIT 许可和固定版本目录，接入全部六个工具目录，并在课程入口加索引。
 - [ ] 用于具体课程时再核实原图来源、案例行情及代码依赖。
+
+## 2026-12-04 Stock Analysis For Quant 完整文件入库
+
+按用户明确要求，把固定上游版本的全部实际文件直接纳入课程分支，替换先前的子模块入口。

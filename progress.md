@@ -31,3 +31,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-04｜接入 Stock Analysis For Quant 全部资料
 
 通过 GitHub 核对 `git/trees/df4bd3c58d7184db4848965b14f5b6930e1a8e9e?recursive=1`，得到 1,221 个文件；读取上游 MIT 许可，查看蜡烛图目录的四张图。在既有课程分支登记子模块和 [资料入口](knowledge/trading-education/source-files/lastancientone-stock-analysis/README.md)，并在 START-HERE 增加入口。未执行外部 Notebook。
+
+## 2026-12-04 Stock Analysis For Quant 完整文件入库
+
+使用 git read-tree 将上游目录纳入版本控制。git rev-parse 核对结果为 2793aaedcd664c3aa4c4ebbb6f5d022508273159，与上游一致。

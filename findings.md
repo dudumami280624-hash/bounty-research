@@ -26,3 +26,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-04｜接入 Stock Analysis For Quant 全部资料
 
 比对 GitHub 固定版本树，未截断。六个分析目录合计纳入完整快照，快照共 1,221 个文件、约 327 MiB。蜡烛图目录单独有 61 个 Notebook、4 张 PNG 和一个 README。采用固定版本子模块以保留完整目录与上游署名。
+
+## 2026-12-04 Stock Analysis For Quant 完整文件入库
+
+上游版本 df4bd3c58d7184db4848965b14f5b6930e1a8e9e 包含 1,221 个文件。通过 Git 文件树哈希核对路径、模式和内容。
