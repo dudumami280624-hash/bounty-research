@@ -13,6 +13,7 @@
 - **未完成：** 98份全部图表的视觉复核、所有相似对按>50%正文覆盖率独立确认、全部技术规则外部事实核验。**私有备份完成≠内容审核完成**。
 
 ## 当前课程及研究的权威入口
+- [Stock Analysis For Quant 完整资料入口](source-files/lastancientone-stock-analysis/README.md)：固定上游版本，涵盖 Excel、MATLAB、Power BI、Python、R、Tableau，并直达蜡烛图图解和代码。
 - [发布台账（Lesson 01–03状态）](x-articles/ARTICLE-LEDGER.md)：区分已发布、用户提供的发布证据与未发布草稿。
 - [课程编辑规则](x-articles/PROJECT-RULES.md)：已锁定的质量与发布权限要求。
 - [当前主题检索目录](integration/research-catalog.json)及[知识融合索引](UNIFIED-KNOWLEDGE.md)：可访问的研究入口。原统一课程与检索规范 `integration/MASTER-CURRICULUM-AND-RETRIEVAL-v1.md` 在当前分支读取返回404，暂不作为可用链接；待定位原件后恢复。上述入口不替代最终课程大纲。

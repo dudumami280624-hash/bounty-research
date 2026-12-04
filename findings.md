@@ -22,3 +22,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-04｜The Market Mind 编辑章程与工作流
 
 [账号内容章程与日常研究工作流](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md) 固定“用原始披露解释投资者含义”的主线。Salesforce 的 125% 使用混合统计范围，80% 使用重算后的同口径基数；不能仅据此推断有机增长或变现。
+
+## 2026-12-04｜接入 Stock Analysis For Quant 全部资料
+
+比对 GitHub 固定版本树，未截断。六个分析目录合计纳入完整快照，快照共 1,221 个文件、约 327 MiB。蜡烛图目录单独有 61 个 Notebook、4 张 PNG 和一个 README。采用固定版本子模块以保留完整目录与上游署名。

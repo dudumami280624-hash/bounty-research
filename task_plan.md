@@ -29,3 +29,8 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-04｜The Market Mind 编辑章程与工作流
 
 - [x] 把已确认的账号定位、英文语气、钩子筛选、五站传播、发前验收与复盘流程整合为[账号内容章程与日常研究工作流](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md)，接入长文和跨会话入口。
+
+## 2026-12-04｜接入 Stock Analysis For Quant 全部资料
+
+- [x] 核对上游 MIT 许可和固定版本目录，接入全部六个工具目录，并在课程入口加索引。
+- [ ] 用于具体课程时再核实原图来源、案例行情及代码依赖。

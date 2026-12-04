@@ -27,3 +27,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-04｜The Market Mind 编辑章程与工作流
 
 将本地工作稿整合为[账号内容章程与日常研究工作流](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md)，在长文技能和跨会话规则中建立读取入口。内容检查覆盖六类首行、五站传播、六项发稿验收、独立推广判断及 Salesforce 原文复算。尚待真实读者数据和独立模型复核。
+
+## 2026-12-04｜接入 Stock Analysis For Quant 全部资料
+
+通过 GitHub 核对 `git/trees/df4bd3c58d7184db4848965b14f5b6930e1a8e9e?recursive=1`，得到 1,221 个文件；读取上游 MIT 许可，查看蜡烛图目录的四张图。在既有课程分支登记子模块和 [资料入口](knowledge/trading-education/source-files/lastancientone-stock-analysis/README.md)，并在 START-HERE 增加入口。未执行外部 Notebook。

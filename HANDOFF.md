@@ -310,3 +310,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-04｜The Market Mind 编辑章程与工作流
 
 下次处理 The Market Mind 的英文 X 主帖、回复、Article、配图或推广复盘，先读[账号内容章程与日常研究工作流](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md)。长文技能和跨会话执行规则已接入该入口。Salesforce 案例已对两份公告复算；独立模型复核及发布表现待实际记录。
+
+## 2026-12-04｜接入 Stock Analysis For Quant 全部资料
+
+[资料入口](knowledge/trading-education/source-files/lastancientone-stock-analysis/README.md)收录六个工具目录和蜡烛图索引。固定上游版本 `df4bd3c58d7184db4848965b14f5b6930e1a8e9e`。本地用子模块命令或获取上游 ZIP，见入口。Notebook 尚未运行，原文规则与案例尚待独立核实。
