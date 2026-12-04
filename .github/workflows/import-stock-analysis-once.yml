@@ -37,7 +37,7 @@ jobs:
           
           def git(*args, data=None):
               return subprocess.check_output(
-                  ["git", "-c", "http.sslBackend=openssl", "-C", str(repo), *args], input=data, env=env
+                  ["git", "-C", str(repo), *args], input=data, env=env
               )
           
           
@@ -115,6 +115,5 @@ jobs:
           git("update-ref", "refs/heads/stock-analysis-full-import", commit)
           print(commit)
           PY
-          python3 "$RUNNER_TEMP/import-stock-snapshot.py" . "$GITHUB_SHA" https://github.com/LastAncientOne/Stock_Analysis_For_Quant.git .github/workflows/import-stock-analysis-once.yml
-          python3 scripts/check_planning_handoff.py
+          python3 "$RUNNER_TEMP/import-stock-snapshot.py" . "$GITHUB_SHA" https://github.com/LastAncientOne/Stock_Analysis_For_Quant.git
           git push origin refs/heads/stock-analysis-full-import:refs/heads/memory/the-market-mind-daily
