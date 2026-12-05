@@ -338,3 +338,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-06｜路线 A 主帖规则
 
 [冷启动执行表](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md#冷启动前-30-天执行表) 第 4 天起，每条主帖验收四选一首句、证据图和一个具体结尾问题。
+
+## 2026-12-06｜英文 FinTwit 回复规范
+
+后续写英文评论前读 [FinTwit 回复规范](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md#英文-fintwit-回复规范)，确认观点、给一个有证据的补充，必要时用具体问题继续对话。

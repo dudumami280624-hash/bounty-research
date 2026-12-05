@@ -55,3 +55,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-06｜路线 A 主帖规则
 
 更新[路线 A 冷启动执行表](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md#冷启动前-30-天执行表)，保存用户确认的第 4 天主帖三项检查。
+
+## 2026-12-06｜英文 FinTwit 回复规范
+
+在路线 A 新增 FinTwit 回复规范，并接入跨会话读取入口。

@@ -50,3 +50,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-06｜路线 A 主帖规则
 
 具体问题应能用文件、算式或图上规则作答。教学假设标明为示例；真实行情标清标的、日期和来源。
+
+## 2026-12-06｜英文 FinTwit 回复规范
+
+回复数量和二次接话用于执行与观察；平台权重以实际数据和平台证据为准。

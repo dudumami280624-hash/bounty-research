@@ -59,3 +59,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-06｜路线 A 主帖规则
 
 - [x] 把第 4 天起的主帖格式由试行选项改为三项必检，并补齐四种英文首句。
+
+## 2026-12-06｜英文 FinTwit 回复规范
+
+- [x] 把英文 FinTwit 账号筛选、回复写法及两周试行节奏纳入路线 A。
