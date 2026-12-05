@@ -156,10 +156,17 @@
 - 按主题相关性复看关注列表，优先识别涨粉机器人和明显不相关的账号。用私密 List 看英文美股内容。原提案的「低于 700」「每日 50–100」留作提案背景，账号质量与单日操作安全没有由这些数字证明。
 - 第三方可见度工具仅作辅助观察。按现有复盘口径记录每篇主帖发布后 24 小时和 48 小时的浏览、点赞、收藏及有效回复。标记自然／付费和主帖／回复／引用，缺少可验证字段就留空。
 
-**第 4 天起｜试行主帖格式**
+**第 4 天起｜每条主帖三项必检**
 
-- 首行选一种：数字对比、反常识但可证实的结果、具体规则问题、可由原文或行情纠正的读法。示例：`Down 25%. Still 20 times earnings.` 或 `Does an intraday break count if the rule requires a close?`
-- 这一轮主帖优先选有可核对原图、原表或真实行情的题材，图上保留期间、单位、来源与品牌水印。结尾用实际核查动作，或提出一个能用原文、数字或明确规则回答的问题。
+1. **首句只选下面一种。**
+   - **数字对比。** `The price fell from $240 to $180. The P/E stayed at 20x.`
+   - **反常识。** `A stock can fall 25% and stay just as expensive on forward earnings.`
+   - **具体规则问题。** `If your rule requires a close above $151, does a $151.98 high count when the stock closes at $150.49?`
+   - **指出一个常见误读。** `A bounce can clear a level intraday and still fail a close-based test.`
+   
+   练习数字在正文标成示例；真实行情则同时给标的、日期、期间及来源。第二句用可核对的数字、表格或规则兑现开头。
+2. **每条主帖必须配图表或截图。** 优先用原文截图、源自真实行情的图表，或标明假设的验算图。图上保留期间、单位、来源，原创排版右下角放 `@TheMarketMindy`。
+3. **每条主帖必须以一个具体问题收尾。** 问题要能用正文给出的规则、算式或原文回答。例如 `Does this pass your intraday test or your close-based test?` 或 `Which Q2 figure would you use to calculate Q3 growth?`
 - 按质量安排一天一条主帖作为测试节奏，发布后的首小时优先处理真实留言。有可证实的新信息时再发后续帖，记录时间与结果。教学继续用具体主题命名。
 - 70% 常规教学与事件核对、20% 热点、10% 互动是提案中的工作量参考。主帖与评论分别记账；同一条主帖只标一个主要类型，用四周数据检查配比是否有用。
 

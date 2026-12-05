@@ -51,3 +51,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-06｜路线 A 冷启动执行表
 
 路线 A 章程新增三阶段执行表，记录内容测试、真实互动与历史清理的确认边界。
+
+## 2026-12-06｜路线 A 主帖规则
+
+更新[路线 A 冷启动执行表](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md#冷启动前-30-天执行表)，保存用户确认的第 4 天主帖三项检查。

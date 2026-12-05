@@ -55,3 +55,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-06｜路线 A 冷启动执行表
 
 - [x] 整合第 1–7 天互动清理、第 4 天起发帖试验和每日互动的执行表。
+
+## 2026-12-06｜路线 A 主帖规则
+
+- [x] 把第 4 天起的主帖格式由试行选项改为三项必检，并补齐四种英文首句。

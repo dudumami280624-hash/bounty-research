@@ -334,3 +334,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-06｜路线 A 冷启动执行表
 
 后续执行参照[冷启动前 30 天执行表](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md#冷启动前-30-天执行表)，主帖与真实互动分开记账。
+
+## 2026-12-06｜路线 A 主帖规则
+
+[冷启动执行表](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md#冷启动前-30-天执行表) 第 4 天起，每条主帖验收四选一首句、证据图和一个具体结尾问题。
