@@ -330,3 +330,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-06｜路线 A 触达诊断复核
 
 见[触达验证口径](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md#用公开数据验证触达)。按同帖龄复盘，使用明确的自然流量或记录缺项。
+
+## 2026-12-06｜路线 A 冷启动执行表
+
+后续执行参照[冷启动前 30 天执行表](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md#冷启动前-30-天执行表)，主帖与真实互动分开记账。

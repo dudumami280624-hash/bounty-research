@@ -51,3 +51,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 
 - [x] 核清用户提供的账号年龄、公开浏览的验证范围和路线 A 测试办法。
 - [ ] 有真实发布样本后，按同帖龄比较自然浏览和有效回复。
+
+## 2026-12-06｜路线 A 冷启动执行表
+
+- [x] 整合第 1–7 天互动清理、第 4 天起发帖试验和每日互动的执行表。

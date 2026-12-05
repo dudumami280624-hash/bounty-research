@@ -47,3 +47,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-06｜路线 A 触达诊断复核
 
 核对 X 官方浏览口径，将可执行诊断合入[路线 A](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md#用公开数据验证触达)。记录样本观察，不把低曝光和清理措施写成已证明的因果或发布承诺。
+
+## 2026-12-06｜路线 A 冷启动执行表
+
+路线 A 章程新增三阶段执行表，记录内容测试、真实互动与历史清理的确认边界。
