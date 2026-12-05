@@ -43,3 +43,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-06｜路线 A 定位与诊断补充
 
 将用户补充的主号诊断合入[现行编辑章程](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md#核心定位与账号诊断)，把可执行调整与尚待检验的运营解释分开。
+
+## 2026-12-06｜路线 A 触达诊断复核
+
+核对 X 官方浏览口径，将可执行诊断合入[路线 A](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md#用公开数据验证触达)。记录样本观察，不把低曝光和清理措施写成已证明的因果或发布承诺。

@@ -326,3 +326,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-06｜路线 A 定位与诊断补充
 
 [现行编辑章程](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md#核心定位与账号诊断) 补充了路线 A 的内容范围与历史运营样本。比较内容表现时使用同帖龄和可得后台指标。
+
+## 2026-12-06｜路线 A 触达诊断复核
+
+见[触达验证口径](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md#用公开数据验证触达)。按同帖龄复盘，使用明确的自然流量或记录缺项。

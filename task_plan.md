@@ -46,3 +46,8 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-06｜路线 A 定位与诊断补充
 
 - [x] 把主号定位、阶段性内容边界与历史诊断融入[路线 A](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md#核心定位与账号诊断)。
+
+## 2026-12-06｜路线 A 触达诊断复核
+
+- [x] 核清用户提供的账号年龄、公开浏览的验证范围和路线 A 测试办法。
+- [ ] 有真实发布样本后，按同帖龄比较自然浏览和有效回复。
