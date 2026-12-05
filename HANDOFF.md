@@ -318,3 +318,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-04 Stock Analysis For Quant 完整文件入库
 
 上游全部文件位于 knowledge/trading-education/source-files/lastancientone-stock-analysis/upstream/。用 git rev-parse HEAD:knowledge/trading-education/source-files/lastancientone-stock-analysis/upstream 对照上游树哈希 2793aaedcd664c3aa4c4ebbb6f5d022508273159。
+
+## 2026-12-06｜The Market Mind 路线 A
+
+已整合[路线 A 执行细则](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md)。后续写英文短帖、制作原文图、引用长文或排财报季工作时先读；图卡右下角固定用 `@TheMarketMindy`。财报监测为初筛流程，发布前须回到原文核对。

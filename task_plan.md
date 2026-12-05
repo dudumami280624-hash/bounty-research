@@ -38,3 +38,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-04 Stock Analysis For Quant 完整文件入库
 
 按用户明确要求，把固定上游版本的全部实际文件直接纳入课程分支，替换先前的子模块入口。
+
+## 2026-12-06｜The Market Mind 路线 A
+
+- [x] 将用户确认的路线 A 平台定位、短帖与配图、引用、财报初筛、风控和相邻选题试验整合到[编辑章程](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md)。

@@ -35,3 +35,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-04 Stock Analysis For Quant 完整文件入库
 
 使用 git read-tree 将上游目录纳入版本控制。git rev-parse 核对结果为 2793aaedcd664c3aa4c4ebbb6f5d022508273159，与上游一致。
+
+## 2026-12-06｜The Market Mind 路线 A
+
+通过 GitHub 读取现行章程和分支记录，整合路线 A 英文短帖、三种图卡与水印、长文引用、财报季和风控规则，更新交接入口。实际发稿及监控执行按独立证据记录。

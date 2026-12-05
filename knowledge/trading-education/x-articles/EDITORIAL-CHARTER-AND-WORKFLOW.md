@@ -1,9 +1,11 @@
 # The Market Mind｜账号内容章程与日常研究工作流
 
 适用账号 [@TheMarketMindy](https://x.com/TheMarketMindy)  
-执行日期 2026-12-04（曼谷时间）
+最近更新 2026-12-06（曼谷时间）
 
 本文件把既有共同公约和 X 编辑规则落实到选题、研究、写作、发布与复盘。 [共同公约](https://github.com/dudumami280624-hash/bounty-research/blob/memory/the-market-mind-daily/knowledge/trading-education/RESEARCH-COVENANT.md) · [X 编辑规则](https://github.com/dudumami280624-hash/bounty-research/blob/memory/the-market-mind-daily/knowledge/trading-education/x-articles/PROJECT-RULES.md)
+
+[路线 A 执行细则](#八路线-ax-发帖配图和后续引用)
 
 ## 一、账号内容章程
 
@@ -117,3 +119,44 @@
 - **读者动作。** 在 12 月公告里搜 “recast”，找到下方表格的 40 亿，再算一次。
 - **复核与交付状态。** 已用两份公司原文复算，已做英文稿与数字对比图。独立模型复核与发布表现均待记录。
 - **下一篇直接调用。** 写环比或同比前，先在最新一期原文查 “recast”、 “restated” 和前期对照表。标题写“重算基准怎样改变计算结果”，避免把混用口径算出来的数字当成公司原先报告的增速。
+
+## 八、路线 A｜X 发帖、配图和后续引用
+
+### 内容范围与发前判断
+
+主号以英文美股 FinTwit 为公开发布和互动方向。持续做美股头条数字核查、用真实案例教读 SEC 文件、科技股与宏观关键数据对照。主页简介同时讲清查证和教学，保留 `Not financial advice.`；长文同样保留。维持现有账号名、头像与横幅。新的 EDGAR 清单上线后再用它接替旧置顶。
+
+短帖第一行给一个可核对的发现，正文交代单位、期间、范围与对投资者的影响，最后给一个能立刻复查的动作。配图能减少核对成本时，优先用一到两张原文图。面向读者的标题、配图、正文和回复用自然的美式英语。发前读一遍，删掉泛泛的同意、表演式反问、重复结论和求赞、求关注等诱导话术。
+
+### 四类短帖
+
+| 场景 | 开头可用的英文句型 | 核查要求 |
+| --- | --- | --- |
+| 口径重算 | `[Company] recast its [quarter] [metric] from [old figure] to [new figure].` | 在最新公告中搜 `recast`，核对表头和脚注。对同一个当前值分别使用旧基数与新基数复算，标出哪一组使用同一统计范围。 |
+| 两份文件对账 | `[A] recognized $[X]M in revenue. [B] reported $[Y]M in purchases over the same [period].` | 保留双方各自的计量口径、期间和附注号。数字差异只有在文件提供依据时才归因。 |
+| 公告措辞 | `[Company] and its partners plan to produce up to [amount] in [activity].` | 保留 `plan`、`up to`、参与方及期间。是否签约、交付时间和收入确认分别查证。 |
+| 价格与时间戳 | `[Ticker] broke [level] at [time and zone]. The post went up at [time and zone].` | 对齐交易对、来源、时区和行情窗口。比较消息前后的价格，因果判断需要独立证据。 |
+
+四案例校准：Salesforce 旧基数 3.2B 与重算 4.0B 分别对应 125% 混用范围和 80% 同口径，Q3 均为 7.2B。Tesla 10-Q Note 13 的 626M 美元是卖方收入，SpaceX 10-Q Note 17 的 480M 美元是买方采购。Credo 单季为 72% 直接客户与 63% 终端客户，六个月为 71% 与 62%。NVIDIA 的 500B 美元是与伙伴的生产计划上限。出处见 [Salesforce Q2](https://www.salesforce.com/news/press-releases/2026/08/26/fy27-q2-earnings/) · [Salesforce Q3](https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx) · [Tesla](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm) · [SpaceX](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm) · [Credo](https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm) · [NVIDIA](https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers/)。
+
+### 三套原文配图
+
+1. **原文标框卡**。顶部一句发现，下方用 SEC 或公司公告实际截图。亮红或亮黄框准关键数值，保留单位、期间、表头和限定词。
+2. **左右对比卡**。标题与原文或两份原文并排。两侧注明来源、定义、单位和期间。在可比或清楚解释差异时标出差额。
+3. **一页清单图**。按去哪找、搜什么、找到后怎么算排版，供读者在下一份文件上操作。
+
+统一深海蓝底、浅色文字。底部左侧放来源，右下角固定浅灰小字 **@TheMarketMindy**。图卡标注用英文。发前以手机宽度确认红黄框对齐，原文、单位和日期足够清楚。可用 Canva、Figma 或现有制图方式。
+
+### 短帖引用主题长文
+
+长文上线后，每次引用都用一个能独立读懂的新发现开场。四类用途包括新案例验证、热点时间戳核查、回答真实读者问题、后续披露复盘。复盘并排给新旧披露，明确哪条数据或条款变了。股价归因需要独立证据。原文只有在能帮读者复核或继续研究时才引用。间隔 3 小时、长文上线 24 小时后开始和每 2～3 天一次可作为排期实验。用相近帖龄的自然曝光、收藏和实质回复比较效果。
+
+### 财报季、监控与扩题
+
+- **财报季跟进。** 1、4、7、10 月用于集中排期。NVDA、TSLA、AAPL、MSFT、META、PLTR、CRM 按公司实际财报日历和 EDGAR 受理时间排班。关键披露出来后 6～12 小时是可测试的处理目标，时效和曝光分开记录。分析证据不足时继续核对。
+- **半自动财报初筛。** 关注 SEC 新提交的 10-Q、10-K、8-K 及公司 IR 公告。按表名、脚注和期间对齐前后两版，列出新增、删改和重算项，保留原文链接、定位词、旧值、新值、单位和期间。以约 20 分钟作为初筛效率目标，用实际耗时衡量。作者逐项回原文、复算并审核英文稿后再决定是否发布。
+- **5,000 粉后的相邻试验。** 到该里程碑后，可用每个方向 3～5 条的小样本试投英文 AI 投研工具实测、财报季风险框架等相邻选题。记录相近帖龄下的自然阅读、收藏、有效回复和可得的关注信号，再决定保留哪些方向。
+
+### 账号与发布边界
+
+围绕公开资料做事实核查和风险解释，保持原创和可追溯署名。禁止个性化买卖建议、喊单、承诺收益、买粉、互赞互关操纵、脚本自动回复、未授权搬运及币圈灰产推广。公共内容集中英文美股与关联一手数据。原文链接服务于可复核性，返佣和推广链接按相关性管理。账号安全使用两步验证及可用的恢复方式；平台审核说法以官方说明为准。2～4 周是观察周期，用实际数据判断内容积累，账号历史标签、固定取关数量和发布时间都不能单独证明发生了降权或恢复。

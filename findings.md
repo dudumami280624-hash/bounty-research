@@ -30,3 +30,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-04 Stock Analysis For Quant 完整文件入库
 
 上游版本 df4bd3c58d7184db4848965b14f5b6930e1a8e9e 包含 1,221 个文件。通过 Git 文件树哈希核对路径、模式和内容。
+
+## 2026-12-06｜The Market Mind 路线 A
+
+四案例统一口径，Credo 单季 72% / 63%，半年 71% / 62%。区分作者自定的时效实验、平台可证实规则及实际发布数据。
