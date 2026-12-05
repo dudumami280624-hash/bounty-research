@@ -34,3 +34,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-06｜The Market Mind 路线 A
 
 四案例统一口径，Credo 单季 72% / 63%，半年 71% / 62%。区分作者自定的时效实验、平台可证实规则及实际发布数据。
+
+## 2026-12-06｜路线 A 定位与诊断补充
+
+历史曝光、关注比例、回复浏览与自引用间隔来自手册样本，因果和完整后台口径尚待证据。Credo 的两张表按既有复核使用单季 72% 和 63%。

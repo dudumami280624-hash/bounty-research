@@ -42,3 +42,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-06｜The Market Mind 路线 A
 
 - [x] 将用户确认的路线 A 平台定位、短帖与配图、引用、财报初筛、风控和相邻选题试验整合到[编辑章程](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md)。
+
+## 2026-12-06｜路线 A 定位与诊断补充
+
+- [x] 把主号定位、阶段性内容边界与历史诊断融入[路线 A](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md#核心定位与账号诊断)。

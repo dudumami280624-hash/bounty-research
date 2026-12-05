@@ -39,3 +39,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-06｜The Market Mind 路线 A
 
 通过 GitHub 读取现行章程和分支记录，整合路线 A 英文短帖、三种图卡与水印、长文引用、财报季和风控规则，更新交接入口。实际发稿及监控执行按独立证据记录。
+
+## 2026-12-06｜路线 A 定位与诊断补充
+
+将用户补充的主号诊断合入[现行编辑章程](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md#核心定位与账号诊断)，把可执行调整与尚待检验的运营解释分开。

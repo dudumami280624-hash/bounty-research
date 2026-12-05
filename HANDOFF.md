@@ -322,3 +322,7 @@ See [verification record](.agents/skills/market-mind-x-article-distillation/FIDE
 ## 2026-12-06｜The Market Mind 路线 A
 
 已整合[路线 A 执行细则](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md)。后续写英文短帖、制作原文图、引用长文或排财报季工作时先读；图卡右下角固定用 `@TheMarketMindy`。财报监测为初筛流程，发布前须回到原文核对。
+
+## 2026-12-06｜路线 A 定位与诊断补充
+
+[现行编辑章程](knowledge/trading-education/x-articles/EDITORIAL-CHARTER-AND-WORKFLOW.md#核心定位与账号诊断) 补充了路线 A 的内容范围与历史运营样本。比较内容表现时使用同帖龄和可得后台指标。
