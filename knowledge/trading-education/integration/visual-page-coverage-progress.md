@@ -11,6 +11,6 @@
 - Page coverage finished but OCR incomplete: 19
 - Actual OCR success pages (new evidence only): 2740
 - Independent RapidOCR recovered pages: 5
-- Embedded-text pages (new evidence only, not OCR): 10875
+- Embedded-text pages (new evidence only, not OCR): 11001
 - Chart semantics independently verified: 0 (not performed by this scanner)
 - Source page hashes and positions only; no copyrighted pages or OCR excerpts.
