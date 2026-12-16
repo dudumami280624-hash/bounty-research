@@ -1,7 +1,7 @@
 {
-  "time_utc": "2026-12-16T06:33:02.712415+00:00",
-  "workflow_run_id": "49735630947",
-  "workflow_sha": "748198b0a204fee54eef5cfb1b8d29b2ae9b93ef",
+  "time_utc": "2026-12-16T17:57:25.761577+00:00",
+  "workflow_run_id": "49865335879",
+  "workflow_sha": "fe99af973ceebbc8d111d7c144ae1865ac2e9095",
   "note": "Static triage flags are NOT verified vulnerabilities.",
   "reports": {
     "global_bounties.json": {
@@ -351,7 +351,7 @@
     },
     "official_scope_status.json": {
       "present": true,
-      "verified_at_utc": "2026-12-16T06:32:01.857764+00:00",
+      "verified_at_utc": "2026-12-16T17:56:22.409753+00:00",
       "program": "Horizen",
       "scope_url": "https://immunefi.com/bug-bounty/horizen/scope/",
       "verified_count": 1,
