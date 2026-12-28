@@ -1,7 +1,7 @@
 {
-  "time_utc": "2026-12-28T08:01:59.607635+00:00",
-  "workflow_run_id": "52252779574",
-  "workflow_sha": "7f915fb1945aafadb2b4aa4ac8713e0597673ca4",
+  "time_utc": "2026-12-28T18:58:35.123846+00:00",
+  "workflow_run_id": "52363313589",
+  "workflow_sha": "3d76137209522ca409e6ca4fa652b452b0975938",
   "note": "Static triage flags are NOT verified vulnerabilities.",
   "reports": {
     "global_bounties.json": {
@@ -164,21 +164,21 @@
       "confirmed_payouts_usd": 0,
       "payout_status": "unknown_no_verified_payment_records",
       "specific_pocs_executed": 0,
-      "conditional_poc_tests_executed": 0,
-      "conditional_poc_execution": "environment_unavailable",
+      "conditional_poc_tests_executed": 6,
+      "conditional_poc_execution": "passed",
       "specific_real_world_exploits_verified": 0
     },
     "specific_poc_results.json": {
       "present": true,
-      "execution": "environment_unavailable",
+      "execution": "passed",
       "test_suite": "RewardAccumulatorReentryTest",
-      "tests_passed": 0,
+      "tests_passed": 6,
       "tests_failed": 0,
       "conditional_simulation_only": true,
       "real_world_exploit_verified": false,
       "official_reward_token_callback_verified": false,
       "ready_to_submit": false,
-      "returncode": null
+      "returncode": 0
     },
     "submission_status.json": {
       "present": true,
@@ -192,8 +192,8 @@
     "lead_verification.json": {
       "present": true,
       "lead_count": 12,
-      "related_sandbox_test_leads": 0,
-      "finding_specific_pocs_executed": 0,
+      "related_sandbox_test_leads": 1,
+      "finding_specific_pocs_executed": 1,
       "verified_vulnerabilities": 0,
       "ready_to_submit": 0,
       "cases": [
@@ -217,9 +217,9 @@
           "id": "12ec614578dc",
           "check": "divide-before-multiply",
           "scope_relevance": "direct_in_scope_source",
-          "poc_status": "not_executed",
+          "poc_status": "finding_specific_arithmetic_property_passed",
           "verified": false,
-          "reason": "No finding-specific proof of real in-scope impact"
+          "reason": "Foundry fuzz confirmed time-window grid in pinned source; no exploitable deviation demonstrated"
         },
         {
           "id": "1429588799f6",
@@ -233,9 +233,9 @@
           "id": "8e48c2a2804a",
           "check": "reentrancy-no-eth",
           "scope_relevance": "direct_in_scope_source",
-          "poc_status": "not_executed",
+          "poc_status": "related_sandbox_test_not_finding_specific",
           "verified": false,
-          "reason": "No finding-specific proof of real in-scope impact"
+          "reason": "Related synthetic callback test passed, but production tZEN callback condition has not yet been checked"
         },
         {
           "id": "20f0b85eac0b",
@@ -301,8 +301,8 @@
       "total": 6,
       "full_acceptance": false,
       "foundry_control_tests": {
-        "execution": "environment_unavailable",
-        "passed": 0,
+        "execution": "passed",
+        "passed": 6,
         "synthetic_only": true
       },
       "business_outcomes": {
@@ -351,7 +351,7 @@
     },
     "official_scope_status.json": {
       "present": true,
-      "verified_at_utc": "2026-12-28T08:01:46.451413+00:00",
+      "verified_at_utc": "2026-12-28T18:57:38.985095+00:00",
       "program": "Horizen",
       "scope_url": "https://immunefi.com/bug-bounty/horizen/scope/",
       "verified_count": 1,
@@ -389,12 +389,29 @@
       "source_repo": "https://github.com/HorizenOfficial/staker-services.git",
       "source_commit": "a404746a693adca207c8c31f3e21fc3762fbb7b8",
       "scope": "frontend/",
-      "execution": "error",
-      "source_pinned": false,
+      "execution": "passed",
+      "source_pinned": true,
       "security_vulnerabilities_verified": 0,
       "bounty_reports_ready": 0,
       "dependency_advisory_counts": null,
-      "checks": {}
+      "checks": {
+        "install": {
+          "ok": true,
+          "returncode": 0
+        },
+        "typecheck": {
+          "ok": true,
+          "returncode": 0
+        },
+        "lint": {
+          "ok": true,
+          "returncode": 0
+        },
+        "test": {
+          "ok": true,
+          "returncode": 0
+        }
+      }
     }
   }
 }
