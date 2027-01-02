@@ -1,9 +1,9 @@
 {
-  "run_id": "53272985912",
+  "run_id": "53320533976",
   "run_attempt": 1,
-  "workflow_commit_sha": "d1b2227ebae2a40cc2d23687115fd05c585fb4d4",
-  "run_url": "https://github.com/dudumami280624-hash/bounty-research/actions/runs/53272985912",
-  "recorded_at_utc": "2027-01-02T08:36:49.474690+00:00",
-  "verification_status": "run_locator_only_not_job_result",
-  "note": "This file proves the workflow reached this step; inspect job logs and final conclusion separately."
+  "workflow_commit_sha": "1cdff79cd8e43475d86bab621cbea091a637240e",
+  "run_url": "https://github.com/dudumami280624-hash/bounty-research/actions/runs/53320533976",
+  "recorded_at_utc": "2027-01-02T15:53:30.170081+00:00",
+  "verification_status": "early_locator_only_not_job_result",
+  "note": "Recorded before extraction; not evidence of successful OCR or passing CI."
 }
